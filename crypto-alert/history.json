@@ -7870,20 +7870,21 @@
     }
   ],
   "last_scan": {
-    "time": "2026-11-29T17:38:24+00:00",
-    "shortlist_count": 10,
+    "time": "2026-11-29T17:40:53+00:00",
+    "shortlist_count": 11,
     "confirmed_count": 0,
     "symbols": [
       "EVAAUSDT",
       "LITUSDT",
-      "CTUSDT",
       "THEUSDT",
-      "BTWUSDT",
+      "CTUSDT",
       "HYPEUSDT",
+      "BTWUSDT",
       "ZROUSDT",
+      "TIAUSDT",
       "NIGHTUSDT",
       "PUMPUSDT",
-      "TIAUSDT"
+      "WUSDT"
     ]
   }
 }
