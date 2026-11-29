@@ -7870,13 +7870,15 @@
     }
   ],
   "last_scan": {
-    "time": "2026-11-29T09:48:33+00:00",
-    "shortlist_count": 3,
+    "time": "2026-11-29T09:50:35+00:00",
+    "shortlist_count": 5,
     "confirmed_count": 0,
     "symbols": [
       "THEUSDT",
       "OUSDT",
-      "LABUSDT"
+      "LABUSDT",
+      "EVAAUSDT",
+      "NIGHTUSDT"
     ]
   }
 }
