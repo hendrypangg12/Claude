@@ -7870,8 +7870,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-11-29T18:14:25+00:00",
-    "shortlist_count": 13,
+    "time": "2026-11-29T18:16:25+00:00",
+    "shortlist_count": 14,
     "confirmed_count": 0,
     "symbols": [
       "FIGHTUSDT",
@@ -7881,12 +7881,13 @@
       "CTUSDT",
       "THEUSDT",
       "HYPEUSDT",
-      "PUMPUSDT",
       "ZROUSDT",
+      "PUMPUSDT",
       "TIAUSDT",
-      "ZECUSDT",
       "WUSDT",
-      "BULLAUSDT"
+      "ZECUSDT",
+      "BULLAUSDT",
+      "NIGHTUSDT"
     ]
   }
 }
