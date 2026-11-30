@@ -7870,24 +7870,25 @@
     }
   ],
   "last_scan": {
-    "time": "2026-11-30T11:38:29+00:00",
-    "shortlist_count": 14,
+    "time": "2026-11-30T11:40:40+00:00",
+    "shortlist_count": 15,
     "confirmed_count": 0,
     "symbols": [
       "FIGHTUSDT",
       "EVAAUSDT",
-      "BULLAUSDT",
       "KAITOUSDT",
+      "BULLAUSDT",
       "LITUSDT",
       "BTWUSDT",
       "ZECUSDT",
       "PUMPUSDT",
-      "HYPEUSDT",
       "BSBUSDT",
+      "HYPEUSDT",
       "WIFUSDT",
-      "ZROUSDT",
+      "WUSDT",
       "PENDLEUSDT",
-      "WUSDT"
+      "ZROUSDT",
+      "ATOMUSDT"
     ]
   }
 }
