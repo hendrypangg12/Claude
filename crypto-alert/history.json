@@ -7870,8 +7870,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-11-30T23:04:26+00:00",
-    "shortlist_count": 19,
+    "time": "2026-11-30T23:06:26+00:00",
+    "shortlist_count": 23,
     "confirmed_count": 0,
     "symbols": [
       "EVAAUSDT",
@@ -7885,14 +7885,18 @@
       "TRUMPUSDT",
       "GRVTUSDT",
       "NEARUSDT",
-      "DOSUSDT",
-      "DOTUSDT",
       "PUMPUSDT",
       "ENAUSDT",
+      "DOSUSDT",
+      "DOTUSDT",
       "UNIUSDT",
       "GALAUSDT",
       "HYPEUSDT",
-      "DOGEUSDT"
+      "DOGEUSDT",
+      "PENDLEUSDT",
+      "AVAXUSDT",
+      "FILUSDT",
+      "WLDUSDT"
     ]
   }
 }
