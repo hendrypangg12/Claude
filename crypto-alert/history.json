@@ -7870,8 +7870,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-11-30T07:08:35+00:00",
-    "shortlist_count": 11,
+    "time": "2026-11-30T07:10:46+00:00",
+    "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
       "EVAAUSDT",
@@ -7880,11 +7880,12 @@
       "BULLAUSDT",
       "LITUSDT",
       "HYPEUSDT",
-      "KAITOUSDT",
       "ZROUSDT",
-      "BSBUSDT",
       "ZECUSDT",
-      "PUMPUSDT"
+      "KAITOUSDT",
+      "BSBUSDT",
+      "PUMPUSDT",
+      "WIFUSDT"
     ]
   }
 }
