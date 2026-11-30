@@ -7870,12 +7870,12 @@
     }
   ],
   "last_scan": {
-    "time": "2026-11-30T09:40:36+00:00",
-    "shortlist_count": 13,
+    "time": "2026-11-30T09:42:25+00:00",
+    "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
-      "EVAAUSDT",
       "FIGHTUSDT",
+      "EVAAUSDT",
       "BTWUSDT",
       "BULLAUSDT",
       "LITUSDT",
@@ -7884,9 +7884,8 @@
       "ZROUSDT",
       "ZECUSDT",
       "PUMPUSDT",
-      "PENDLEUSDT",
       "WUSDT",
-      "AEROUSDT"
+      "PENDLEUSDT"
     ]
   }
 }
