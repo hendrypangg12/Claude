@@ -7918,16 +7918,16 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-01T16:14:27+00:00",
-    "shortlist_count": 30,
+    "time": "2026-12-01T16:16:29+00:00",
+    "shortlist_count": 28,
     "confirmed_count": 0,
     "symbols": [
       "TRUMPUSDT",
       "RIVERUSDT",
       "WLFIUSDT",
       "BTWUSDT",
-      "AGTUSDT",
       "JCTUSDT",
+      "AGTUSDT",
       "AKEUSDT",
       "PUMPUSDT",
       "ETHFIUSDT",
@@ -7948,10 +7948,8 @@
       "SUIUSDT",
       "ADAUSDT",
       "LITUSDT",
-      "BLESSUSDT",
-      "GRAMUSDT",
       "PENDLEUSDT",
-      "XLMUSDT"
+      "BCHUSDT"
     ]
   }
 }
