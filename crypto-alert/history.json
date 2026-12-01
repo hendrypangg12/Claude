@@ -7918,7 +7918,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-01T11:38:30+00:00",
+    "time": "2026-12-01T11:40:47+00:00",
     "shortlist_count": 25,
     "confirmed_count": 0,
     "symbols": [
@@ -7941,12 +7941,12 @@
       "TRADOORUSDT",
       "ZROUSDT",
       "DOTUSDT",
-      "AKEUSDT",
-      "ADAUSDT",
       "GRAMUSDT",
       "RUNEUSDT",
+      "ADAUSDT",
       "SUIUSDT",
-      "PENDLEUSDT"
+      "PENDLEUSDT",
+      "TIAUSDT"
     ]
   }
 }
