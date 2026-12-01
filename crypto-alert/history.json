@@ -7966,7 +7966,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-01T19:26:27+00:00",
+    "time": "2026-12-01T19:28:28+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
@@ -7990,16 +7990,16 @@
       "AEROUSDT",
       "XPLUSDT",
       "UNIUSDT",
-      "AKEUSDT",
       "DOTUSDT",
-      "INJUSDT",
       "TIAUSDT",
-      "CRVUSDT",
+      "INJUSDT",
       "SUIUSDT",
+      "CRVUSDT",
       "ADAUSDT",
+      "AKEUSDT",
       "PENDLEUSDT",
-      "SOLUSDT",
-      "GRAMUSDT"
+      "BTCUSDT",
+      "SOLUSDT"
     ]
   }
 }
