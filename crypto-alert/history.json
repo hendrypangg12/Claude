@@ -7894,27 +7894,31 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-01T07:22:36+00:00",
-    "shortlist_count": 17,
+    "time": "2026-12-01T07:24:26+00:00",
+    "shortlist_count": 21,
     "confirmed_count": 0,
     "symbols": [
       "RIVERUSDT",
       "BTWUSDT",
       "EVAAUSDT",
-      "TRADOORUSDT",
-      "FIGHTUSDT",
       "GRVTUSDT",
+      "FIGHTUSDT",
+      "TRADOORUSDT",
       "ZECUSDT",
       "TRUMPUSDT",
-      "ETHFIUSDT",
       "NEARUSDT",
+      "ETHFIUSDT",
       "PUMPUSDT",
       "PYTHUSDT",
-      "AKEUSDT",
+      "SWARMSUSDT",
+      "ENAUSDT",
       "DOTUSDT",
       "UNIUSDT",
-      "ENAUSDT",
-      "KAITOUSDT"
+      "BLESSUSDT",
+      "AKEUSDT",
+      "KAITOUSDT",
+      "INJUSDT",
+      "ADAUSDT"
     ]
   }
 }
