@@ -7894,8 +7894,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-01T05:38:28+00:00",
-    "shortlist_count": 19,
+    "time": "2026-12-01T05:40:44+00:00",
+    "shortlist_count": 21,
     "confirmed_count": 0,
     "symbols": [
       "RIVERUSDT",
@@ -7914,9 +7914,11 @@
       "KAITOUSDT",
       "DOTUSDT",
       "UNIUSDT",
+      "DOSUSDT",
       "GALAUSDT",
       "AEROUSDT",
-      "ADAUSDT"
+      "ADAUSDT",
+      "BLESSUSDT"
     ]
   }
 }
