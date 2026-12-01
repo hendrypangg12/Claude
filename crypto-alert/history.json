@@ -7870,8 +7870,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-01T01:02:34+00:00",
-    "shortlist_count": 12,
+    "time": "2026-12-01T01:04:45+00:00",
+    "shortlist_count": 14,
     "confirmed_count": 0,
     "symbols": [
       "RIVERUSDT",
@@ -7884,8 +7884,10 @@
       "ZECUSDT",
       "KAITOUSDT",
       "TRUMPUSDT",
+      "PUMPUSDT",
       "DOTUSDT",
-      "PUMPUSDT"
+      "NEARUSDT",
+      "DOSUSDT"
     ]
   }
 }
