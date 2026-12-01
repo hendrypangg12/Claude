@@ -7913,11 +7913,12 @@
       "funding_rate": 0.005,
       "orderbook_ratio": 0.6438921537840384,
       "time": "2026-12-01T10:44:34+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-01T10:50:37+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-01T10:48:30+00:00",
+    "time": "2026-12-01T10:50:37+00:00",
     "shortlist_count": 20,
     "confirmed_count": 0,
     "symbols": [
@@ -7934,13 +7935,13 @@
       "PYTHUSDT",
       "ENAUSDT",
       "AEROUSDT",
-      "TRADOORUSDT",
       "UNIUSDT",
-      "HYPEUSDT",
+      "TRADOORUSDT",
       "INJUSDT",
+      "HYPEUSDT",
       "DOTUSDT",
       "ADAUSDT",
-      "SUIUSDT"
+      "BSBUSDT"
     ]
   }
 }
