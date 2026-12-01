@@ -2,6 +2,17 @@
   "brand": "storykantor",
   "posts": [
     {
+      "id": "2026-12-02_01-03-30",
+      "date": "2026-12-02",
+      "time": "01:03",
+      "label": "STORY KANTOR",
+      "title": "Naik gaji 10 persen, kerjaan naik 200 persen.",
+      "tanggal_berita": "",
+      "sumber": "",
+      "slides": 1,
+      "reel": true
+    },
+    {
       "id": "2026-12-01_19-07-07",
       "date": "2026-12-01",
       "time": "19:07",
@@ -143,17 +154,6 @@
       "sumber": "",
       "slides": 1,
       "reel": false
-    },
-    {
-      "id": "2026-11-28_04-36-13",
-      "date": "2026-11-28",
-      "time": "04:36",
-      "label": "STORY KANTOR",
-      "title": "THR cair, abis buat nutup utang bulan lalu.",
-      "tanggal_berita": "",
-      "sumber": "",
-      "slides": 1,
-      "reel": true
     }
   ]
 }
