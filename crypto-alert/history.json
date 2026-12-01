@@ -13,7 +13,7 @@
     "DEXEUSDT": "2026-07-28T08:32:35+00:00",
     "EULUSDT": "2026-07-25T18:10:34+00:00",
     "NILUSDT": "2026-07-27T12:14:29+00:00",
-    "BTWUSDT": "2026-12-01T03:56:34+00:00",
+    "BTWUSDT": "2026-12-01T10:44:34+00:00",
     "BROCCOLIF3BUSDT": "2026-07-28T08:16:41+00:00",
     "COTIUSDT": "2026-08-06T06:24:41+00:00",
     "EPICUSDT": "2026-09-20T15:18:27+00:00",
@@ -7891,12 +7891,35 @@
       "time": "2026-12-01T03:56:34+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-01T04:48:33+00:00"
+    },
+    {
+      "symbol": "BTWUSDT",
+      "pct": 9.48,
+      "price": 2.056053,
+      "quote_volume": 1049604.430147,
+      "risk": "🟡 MEDIUM RISK",
+      "confidence": "MEDIUM (historis ~55% win rate dari backtest, n=51)",
+      "vol_ratio": 0.27623243023018945,
+      "retrace_pct": 1.1037518037518168,
+      "wick_ratio": 0.012647456971570941,
+      "rsi": 67.82062887152888,
+      "divergence": false,
+      "vol_spike": 0.7306176139236391,
+      "btc_pct": 0.38925406434989185,
+      "sl": 2.09979,
+      "tp1": 2.010198362,
+      "tp2": 1.9676926380000002,
+      "tp3": 1.898891,
+      "funding_rate": 0.005,
+      "orderbook_ratio": 0.6438921537840384,
+      "time": "2026-12-01T10:44:34+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-01T10:42:29+00:00",
-    "shortlist_count": 19,
-    "confirmed_count": 0,
+    "time": "2026-12-01T10:44:34+00:00",
+    "shortlist_count": 20,
+    "confirmed_count": 1,
     "symbols": [
       "RIVERUSDT",
       "BTWUSDT",
@@ -7904,19 +7927,20 @@
       "GRVTUSDT",
       "BLESSUSDT",
       "PUMPUSDT",
-      "ZECUSDT",
       "TRUMPUSDT",
+      "ZECUSDT",
       "NEARUSDT",
       "ETHFIUSDT",
       "PYTHUSDT",
+      "ENAUSDT",
       "TRADOORUSDT",
       "AEROUSDT",
-      "ENAUSDT",
       "UNIUSDT",
       "INJUSDT",
       "HYPEUSDT",
+      "ADAUSDT",
       "DOTUSDT",
-      "ADAUSDT"
+      "SUIUSDT"
     ]
   }
 }
