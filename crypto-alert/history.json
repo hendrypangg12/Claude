@@ -128,7 +128,7 @@
     "PIPPINUSDT": "2026-11-19T02:06:32+00:00",
     "PIEVERSEUSDT": "2026-11-27T18:20:37+00:00",
     "VANAUSDT": "2026-12-02T04:34:48+00:00",
-    "FIGHTUSDT": "2026-12-02T06:16:40+00:00"
+    "FIGHTUSDT": "2026-12-02T15:40:37+00:00"
   },
   "alerts": [
     {
@@ -8037,19 +8037,41 @@
       "time": "2026-12-02T10:30:46+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-02T10:40:38+00:00"
+    },
+    {
+      "symbol": "FIGHTUSDT",
+      "pct": 9.73,
+      "price": 0.022354,
+      "quote_volume": 948242.492633,
+      "risk": "🟡 MEDIUM RISK",
+      "confidence": "MEDIUM (historis ~55% win rate dari backtest, n=51)",
+      "vol_ratio": 0.24927839703533783,
+      "retrace_pct": 1.6412196946363435,
+      "wick_ratio": 0.20507399577166938,
+      "rsi": 66.76394035949912,
+      "divergence": false,
+      "vol_spike": 0.7126526238797244,
+      "btc_pct": -0.07199965539775914,
+      "sl": 0.022954270000000002,
+      "tp1": 0.02195727,
+      "tp2": 0.02148173,
+      "tp3": 0.020712,
+      "funding_rate": 0.05,
+      "orderbook_ratio": 0.588740499580296,
+      "time": "2026-12-02T15:40:37+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-02T15:38:26+00:00",
-    "shortlist_count": 6,
-    "confirmed_count": 0,
+    "time": "2026-12-02T15:40:37+00:00",
+    "shortlist_count": 5,
+    "confirmed_count": 1,
     "symbols": [
       "MEMEUSDT",
       "FIGHTUSDT",
       "AGTUSDT",
       "BULLAUSDT",
-      "ARIAUSDT",
-      "EVAAUSDT"
+      "ARIAUSDT"
     ]
   }
 }
