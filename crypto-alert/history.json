@@ -128,7 +128,8 @@
     "PIPPINUSDT": "2026-11-19T02:06:32+00:00",
     "PIEVERSEUSDT": "2026-11-27T18:20:37+00:00",
     "VANAUSDT": "2026-12-02T04:34:48+00:00",
-    "FIGHTUSDT": "2026-12-02T15:40:37+00:00"
+    "FIGHTUSDT": "2026-12-02T15:40:37+00:00",
+    "MEMEUSDT": "2026-12-02T21:26:35+00:00"
   },
   "alerts": [
     {
@@ -8061,18 +8062,40 @@
       "time": "2026-12-02T15:40:37+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-02T15:46:47+00:00"
+    },
+    {
+      "symbol": "MEMEUSDT",
+      "pct": 8.65,
+      "price": 0.0005767,
+      "quote_volume": 385588.7009185,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM (historis ~55% win rate dari backtest, n=51)",
+      "vol_ratio": 0.3615668145780703,
+      "retrace_pct": 1.2838069154399212,
+      "wick_ratio": 0.0,
+      "rsi": 68.4026059549811,
+      "divergence": false,
+      "vol_spike": 0.7843393272163453,
+      "btc_pct": -0.42357288899020257,
+      "sl": 0.000590042,
+      "tp1": 0.000566437,
+      "tp2": 0.000555463,
+      "tp3": 0.0005377,
+      "funding_rate": -0.46,
+      "orderbook_ratio": 6.051904576859432,
+      "time": "2026-12-02T21:26:35+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-02T21:24:27+00:00",
-    "shortlist_count": 5,
-    "confirmed_count": 0,
+    "time": "2026-12-02T21:26:35+00:00",
+    "shortlist_count": 4,
+    "confirmed_count": 1,
     "symbols": [
       "MEMEUSDT",
       "AGTUSDT",
       "FIGHTUSDT",
-      "BULLAUSDT",
-      "EVAAUSDT"
+      "BULLAUSDT"
     ]
   }
 }
