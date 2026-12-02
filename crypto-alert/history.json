@@ -7986,12 +7986,13 @@
       "funding_rate": -0.479,
       "orderbook_ratio": 0.8029038433480854,
       "time": "2026-12-02T04:34:48+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-02T04:52:25+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-02T04:50:33+00:00",
-    "shortlist_count": 8,
+    "time": "2026-12-02T04:52:25+00:00",
+    "shortlist_count": 7,
     "confirmed_count": 0,
     "symbols": [
       "FIGHTUSDT",
@@ -8000,8 +8001,7 @@
       "BULLAUSDT",
       "BTWUSDT",
       "BERAUSDT",
-      "TRUMPUSDT",
-      "GRVTUSDT"
+      "TRUMPUSDT"
     ]
   }
 }
