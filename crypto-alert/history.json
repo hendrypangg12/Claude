@@ -126,7 +126,8 @@
     "CLANKERUSDT": "2026-11-04T18:58:24+00:00",
     "ELSAUSDT": "2026-11-05T03:56:25+00:00",
     "PIPPINUSDT": "2026-11-19T02:06:32+00:00",
-    "PIEVERSEUSDT": "2026-11-27T18:20:37+00:00"
+    "PIEVERSEUSDT": "2026-11-27T18:20:37+00:00",
+    "VANAUSDT": "2026-12-02T04:34:48+00:00"
   },
   "alerts": [
     {
@@ -7963,18 +7964,41 @@
       "time": "2026-12-01T18:54:30+00:00",
       "outcome": "tp1_hit",
       "outcome_time": "2026-12-01T19:12:26+00:00"
+    },
+    {
+      "symbol": "VANAUSDT",
+      "pct": 13.6,
+      "price": 0.9212,
+      "quote_volume": 267434.4415,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM-HIGH (historis ~62% win rate dari backtest, n=13)",
+      "vol_ratio": 0.3720237196944479,
+      "retrace_pct": 1.7386666666666648,
+      "wick_ratio": 0.5902439024390255,
+      "rsi": 65.81768248463504,
+      "divergence": false,
+      "vol_spike": 0.07058299125738456,
+      "btc_pct": 0.4624613293843254,
+      "sl": 0.946875,
+      "tp1": 0.8946396,
+      "tp2": 0.8681604,
+      "tp3": 0.8253,
+      "funding_rate": -0.479,
+      "orderbook_ratio": 0.8029038433480854,
+      "time": "2026-12-02T04:34:48+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-02T04:32:23+00:00",
+    "time": "2026-12-02T04:34:48+00:00",
     "shortlist_count": 8,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "symbols": [
       "FIGHTUSDT",
       "VANAUSDT",
       "AGTUSDT",
-      "BULLAUSDT",
       "BTWUSDT",
+      "BULLAUSDT",
       "BERAUSDT",
       "TRUMPUSDT",
       "GRVTUSDT"
