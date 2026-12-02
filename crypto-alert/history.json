@@ -7966,8 +7966,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-02T01:42:25+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-02T01:44:33+00:00",
+    "shortlist_count": 15,
     "confirmed_count": 0,
     "symbols": [
       "FIGHTUSDT",
@@ -7977,13 +7977,14 @@
       "BERAUSDT",
       "TRUMPUSDT",
       "PYTHUSDT",
-      "WLFIUSDT",
       "TRADOORUSDT",
+      "WLFIUSDT",
       "AGTUSDT",
       "JCTUSDT",
-      "AKEUSDT",
       "MYXUSDT",
-      "GRVTUSDT"
+      "AKEUSDT",
+      "GRVTUSDT",
+      "ETHFIUSDT"
     ]
   }
 }
