@@ -7991,18 +7991,19 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-02T04:58:25+00:00",
-    "shortlist_count": 8,
+    "time": "2026-12-02T05:00:42+00:00",
+    "shortlist_count": 9,
     "confirmed_count": 0,
     "symbols": [
       "FIGHTUSDT",
-      "AGTUSDT",
       "VANAUSDT",
+      "AGTUSDT",
       "BULLAUSDT",
       "BTWUSDT",
       "BERAUSDT",
       "GRVTUSDT",
-      "TRUMPUSDT"
+      "TRUMPUSDT",
+      "EVAAUSDT"
     ]
   }
 }
