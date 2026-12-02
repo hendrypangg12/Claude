@@ -8035,21 +8035,22 @@
       "funding_rate": 0.15,
       "orderbook_ratio": 0.7839809700565304,
       "time": "2026-12-02T10:30:46+00:00",
-      "outcome": null
+      "outcome": "sl_hit",
+      "outcome_time": "2026-12-02T10:40:38+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-02T10:38:29+00:00",
+    "time": "2026-12-02T10:40:38+00:00",
     "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "FIGHTUSDT",
       "AGTUSDT",
       "EVAAUSDT",
-      "VANAUSDT",
-      "BTWUSDT",
       "BLESSUSDT",
       "BULLAUSDT",
+      "VANAUSDT",
+      "BTWUSDT",
       "GRVTUSDT",
       "CTUSDT",
       "ARIAUSDT"
