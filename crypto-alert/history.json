@@ -7966,24 +7966,23 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-02T00:00:45+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-02T00:02:25+00:00",
+    "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
       "FIGHTUSDT",
-      "BULLAUSDT",
       "BTWUSDT",
-      "TRUMPUSDT",
+      "BULLAUSDT",
+      "VANAUSDT",
       "WLFIUSDT",
+      "TRUMPUSDT",
       "AGTUSDT",
       "JCTUSDT",
       "TRADOORUSDT",
-      "VANAUSDT",
       "PYTHUSDT",
       "ETHFIUSDT",
-      "AKEUSDT",
-      "FOLKSUSDT",
-      "MYXUSDT"
+      "MYXUSDT",
+      "FOLKSUSDT"
     ]
   }
 }
