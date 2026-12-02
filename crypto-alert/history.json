@@ -17,7 +17,7 @@
     "BROCCOLIF3BUSDT": "2026-07-28T08:16:41+00:00",
     "COTIUSDT": "2026-08-06T06:24:41+00:00",
     "EPICUSDT": "2026-09-20T15:18:27+00:00",
-    "BULLAUSDT": "2026-12-01T18:54:30+00:00",
+    "BULLAUSDT": "2026-12-02T10:30:46+00:00",
     "KOMAUSDT": "2026-08-03T19:36:31+00:00",
     "BEATUSDT": "2026-10-27T14:30:41+00:00",
     "GIGGLEUSDT": "2026-08-01T03:18:36+00:00",
@@ -8013,22 +8013,45 @@
       "time": "2026-12-02T06:16:40+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-02T06:28:42+00:00"
+    },
+    {
+      "symbol": "BULLAUSDT",
+      "pct": 13.5,
+      "price": 0.053105,
+      "quote_volume": 2136076.51552,
+      "risk": "🟡 MEDIUM RISK",
+      "confidence": "MEDIUM-HIGH (historis ~62% win rate dari backtest, n=13)",
+      "vol_ratio": 0.42422004064271873,
+      "retrace_pct": 0.6417452477174133,
+      "wick_ratio": 0.020028612303290443,
+      "rsi": 70.4058863467884,
+      "divergence": true,
+      "vol_spike": 0.10970337901836959,
+      "btc_pct": -0.07493945297548985,
+      "sl": 0.053982480000000006,
+      "tp1": 0.051019626,
+      "tp2": 0.049519374000000005,
+      "tp3": 0.047091,
+      "funding_rate": 0.15,
+      "orderbook_ratio": 0.7839809700565304,
+      "time": "2026-12-02T10:30:46+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-02T10:28:26+00:00",
+    "time": "2026-12-02T10:30:46+00:00",
     "shortlist_count": 10,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "symbols": [
       "FIGHTUSDT",
       "AGTUSDT",
       "EVAAUSDT",
       "BLESSUSDT",
+      "VANAUSDT",
       "BULLAUSDT",
       "BTWUSDT",
-      "VANAUSDT",
-      "GRVTUSDT",
       "CTUSDT",
+      "GRVTUSDT",
       "ARIAUSDT"
     ]
   }
