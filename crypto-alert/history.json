@@ -129,7 +129,8 @@
     "PIEVERSEUSDT": "2026-11-27T18:20:37+00:00",
     "VANAUSDT": "2026-12-02T04:34:48+00:00",
     "FIGHTUSDT": "2026-12-02T15:40:37+00:00",
-    "MEMEUSDT": "2026-12-02T21:26:35+00:00"
+    "MEMEUSDT": "2026-12-02T21:26:35+00:00",
+    "RIVERUSDT": "2026-12-03T00:22:27+00:00"
   },
   "alerts": [
     {
@@ -8086,18 +8087,40 @@
       "time": "2026-12-02T21:26:35+00:00",
       "outcome": "tp1_hit",
       "outcome_time": "2026-12-02T21:32:36+00:00"
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "pct": 9.64,
+      "price": 0.9218,
+      "quote_volume": 475484.0629,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM (historis ~55% win rate dari backtest, n=51)",
+      "vol_ratio": 0.3323604227585328,
+      "retrace_pct": 0.9988186016539669,
+      "wick_ratio": 0.1878172588832501,
+      "rsi": 68.45542447279301,
+      "divergence": false,
+      "vol_spike": 0.1043212570929725,
+      "btc_pct": 0.25730234771025406,
+      "sl": 0.940411,
+      "tp1": 0.8998142,
+      "tp2": 0.8804858,
+      "tp3": 0.8492,
+      "funding_rate": -0.037,
+      "orderbook_ratio": 0.8510476304967416,
+      "time": "2026-12-03T00:22:27+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-03T00:20:34+00:00",
-    "shortlist_count": 5,
-    "confirmed_count": 0,
+    "time": "2026-12-03T00:22:27+00:00",
+    "shortlist_count": 4,
+    "confirmed_count": 1,
     "symbols": [
       "MEMEUSDT",
       "AGTUSDT",
       "RIVERUSDT",
-      "FIGHTUSDT",
-      "EVAAUSDT"
+      "FIGHTUSDT"
     ]
   }
 }
