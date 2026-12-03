@@ -130,7 +130,7 @@
     "VANAUSDT": "2026-12-02T04:34:48+00:00",
     "FIGHTUSDT": "2026-12-02T15:40:37+00:00",
     "MEMEUSDT": "2026-12-02T21:26:35+00:00",
-    "RIVERUSDT": "2026-12-03T00:22:27+00:00"
+    "RIVERUSDT": "2026-12-03T10:52:29+00:00"
   },
   "alerts": [
     {
@@ -8159,12 +8159,35 @@
       "time": "2026-12-03T09:56:28+00:00",
       "outcome": "tp1_hit",
       "outcome_time": "2026-12-03T10:04:31+00:00"
+    },
+    {
+      "symbol": "RIVERUSDT",
+      "pct": 8.66,
+      "price": 1.0046,
+      "quote_volume": 1265281.9642,
+      "risk": "🟡 MEDIUM RISK",
+      "confidence": "MEDIUM (historis ~55% win rate dari backtest, n=51)",
+      "vol_ratio": 0.2274478551999324,
+      "retrace_pct": 0.5740300870942229,
+      "wick_ratio": 0.6724137931034476,
+      "rsi": 68.92198441718725,
+      "divergence": false,
+      "vol_spike": 0.2462795787132516,
+      "btc_pct": -0.9317897819623121,
+      "sl": 1.020504,
+      "tp1": 0.979649,
+      "tp2": 0.9606509999999999,
+      "tp3": 0.9299,
+      "funding_rate": 0.022,
+      "orderbook_ratio": 0.9108459344562234,
+      "time": "2026-12-03T10:52:29+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-03T10:50:35+00:00",
+    "time": "2026-12-03T10:52:29+00:00",
     "shortlist_count": 4,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "symbols": [
       "AGTUSDT",
       "RIVERUSDT",
