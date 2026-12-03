@@ -130,7 +130,8 @@
     "VANAUSDT": "2026-12-02T04:34:48+00:00",
     "FIGHTUSDT": "2026-12-02T15:40:37+00:00",
     "MEMEUSDT": "2026-12-02T21:26:35+00:00",
-    "RIVERUSDT": "2026-12-03T10:52:29+00:00"
+    "RIVERUSDT": "2026-12-03T10:52:29+00:00",
+    "STRKUSDT": "2026-12-03T14:26:35+00:00"
   },
   "alerts": [
     {
@@ -8183,15 +8184,38 @@
       "time": "2026-12-03T10:52:29+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-03T11:12:28+00:00"
+    },
+    {
+      "symbol": "STRKUSDT",
+      "pct": 8.69,
+      "price": 0.03783,
+      "quote_volume": 3268767.65985,
+      "risk": "🟠 MODERATE (tetep leverage — gak ada yang beneran 'aman')",
+      "confidence": "MEDIUM (historis ~55% win rate dari backtest, n=51)",
+      "vol_ratio": 0.5096668210718589,
+      "retrace_pct": 0.8387942332896482,
+      "wick_ratio": 0.5882352941176638,
+      "rsi": 66.67930914704456,
+      "divergence": true,
+      "vol_spike": 0.5755505521045553,
+      "btc_pct": 0.6692337889956507,
+      "sl": 0.0385315,
+      "tp1": 0.0369849,
+      "tp2": 0.0362651,
+      "tp3": 0.0351,
+      "funding_rate": -0.011,
+      "orderbook_ratio": 1.0562816851278742,
+      "time": "2026-12-03T14:26:35+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-03T14:24:27+00:00",
+    "time": "2026-12-03T14:26:35+00:00",
     "shortlist_count": 9,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "symbols": [
-      "AGTUSDT",
       "STRKUSDT",
+      "AGTUSDT",
       "ALGOUSDT",
       "RIVERUSDT",
       "BTWUSDT",
