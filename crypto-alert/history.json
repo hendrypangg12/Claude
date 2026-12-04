@@ -8234,13 +8234,14 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-04T19:30:43+00:00",
-    "shortlist_count": 3,
-    "confirmed_count": 1,
+    "time": "2026-12-04T19:32:41+00:00",
+    "shortlist_count": 4,
+    "confirmed_count": 0,
     "symbols": [
       "BTWUSDT",
       "BLESSUSDT",
-      "WIFUSDT"
+      "WIFUSDT",
+      "ZECUSDT"
     ]
   }
 }
