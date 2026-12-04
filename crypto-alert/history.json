@@ -13,7 +13,7 @@
     "DEXEUSDT": "2026-07-28T08:32:35+00:00",
     "EULUSDT": "2026-07-25T18:10:34+00:00",
     "NILUSDT": "2026-07-27T12:14:29+00:00",
-    "BTWUSDT": "2026-12-03T09:56:28+00:00",
+    "BTWUSDT": "2026-12-04T19:30:43+00:00",
     "BROCCOLIF3BUSDT": "2026-07-28T08:16:41+00:00",
     "COTIUSDT": "2026-08-06T06:24:41+00:00",
     "EPICUSDT": "2026-09-20T15:18:27+00:00",
@@ -8208,15 +8208,39 @@
       "time": "2026-12-03T14:26:35+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-03T14:32:46+00:00"
+    },
+    {
+      "symbol": "BTWUSDT",
+      "pct": 8.89,
+      "price": 2.979674,
+      "quote_volume": 353941.810764,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM (historis ~55% win rate dari backtest, n=51)",
+      "vol_ratio": 0.5968368198810148,
+      "retrace_pct": 0.6775333333333282,
+      "wick_ratio": 0.4816971926329019,
+      "rsi": 66.28657611955475,
+      "divergence": false,
+      "vol_spike": 0.4694947220594124,
+      "btc_pct": 0.9482855207580493,
+      "sl": 3.0300000000000002,
+      "tp1": 2.906458896,
+      "tp2": 2.848669104,
+      "tp3": 2.755128,
+      "funding_rate": 0.114,
+      "orderbook_ratio": 0.2198954253511517,
+      "time": "2026-12-04T19:30:43+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-04T19:28:24+00:00",
-    "shortlist_count": 2,
-    "confirmed_count": 0,
+    "time": "2026-12-04T19:30:43+00:00",
+    "shortlist_count": 3,
+    "confirmed_count": 1,
     "symbols": [
       "BTWUSDT",
-      "BLESSUSDT"
+      "BLESSUSDT",
+      "WIFUSDT"
     ]
   }
 }
