@@ -8211,21 +8211,22 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-04T11:36:27+00:00",
-    "shortlist_count": 11,
+    "time": "2026-12-04T11:38:28+00:00",
+    "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
       "ZECUSDT",
-      "BULLAUSDT",
       "STABLEUSDT",
       "ALGOUSDT",
-      "TRUMPUSDT",
+      "BULLAUSDT",
       "WIFUSDT",
+      "TRUMPUSDT",
       "HYPEUSDT",
       "INJUSDT",
-      "STRKUSDT",
       "NEARUSDT",
-      "SOLUSDT"
+      "STRKUSDT",
+      "SOLUSDT",
+      "SUIUSDT"
     ]
   }
 }
