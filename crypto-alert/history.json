@@ -8211,20 +8211,19 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-04T06:02:32+00:00",
-    "shortlist_count": 10,
+    "time": "2026-12-04T06:04:29+00:00",
+    "shortlist_count": 9,
     "confirmed_count": 0,
     "symbols": [
-      "STRKUSDT",
       "AGTUSDT",
+      "STRKUSDT",
       "STABLEUSDT",
       "ALGOUSDT",
       "ZECUSDT",
       "CTUSDT",
       "NEARUSDT",
-      "NAORISUSDT",
-      "TRUMPUSDT",
-      "INJUSDT"
+      "INJUSDT",
+      "TRUMPUSDT"
     ]
   }
 }
