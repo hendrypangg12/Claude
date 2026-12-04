@@ -2,6 +2,17 @@
   "brand": "storykantor",
   "posts": [
     {
+      "id": "2026-12-05_04-09-10",
+      "date": "2026-12-05",
+      "time": "04:09",
+      "label": "STORY KANTOR",
+      "title": "Diawasin ketat tiap 10 menit, katanya biar kerjaan lebih rapi.",
+      "tanggal_berita": "",
+      "sumber": "",
+      "slides": 1,
+      "reel": true
+    },
+    {
       "id": "2026-12-04_18-39-27",
       "date": "2026-12-04",
       "time": "18:39",
@@ -143,17 +154,6 @@
       "sumber": "",
       "slides": 1,
       "reel": true
-    },
-    {
-      "id": "2026-12-01_00-24-31",
-      "date": "2026-12-01",
-      "time": "00:24",
-      "label": "STORY KANTOR",
-      "title": "Meeting yang harusnya 10 menit, molor jadi 2 jam tanpa keputusan.",
-      "tanggal_berita": "",
-      "sumber": "",
-      "slides": 1,
-      "reel": false
     }
   ]
 }
