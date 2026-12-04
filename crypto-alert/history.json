@@ -8230,18 +8230,18 @@
       "funding_rate": 0.114,
       "orderbook_ratio": 0.2198954253511517,
       "time": "2026-12-04T19:30:43+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-04T19:38:24+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-04T19:36:27+00:00",
-    "shortlist_count": 5,
+    "time": "2026-12-04T19:38:24+00:00",
+    "shortlist_count": 4,
     "confirmed_count": 0,
     "symbols": [
       "BTWUSDT",
       "BLESSUSDT",
       "ZECUSDT",
-      "WIFUSDT",
       "STABLEUSDT"
     ]
   }
