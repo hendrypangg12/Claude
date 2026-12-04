@@ -8211,8 +8211,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-04T12:48:28+00:00",
-    "shortlist_count": 23,
+    "time": "2026-12-04T12:51:04+00:00",
+    "shortlist_count": 24,
     "confirmed_count": 0,
     "symbols": [
       "ZECUSDT",
@@ -8220,24 +8220,25 @@
       "STABLEUSDT",
       "HYPEUSDT",
       "TRUMPUSDT",
-      "WIFUSDT",
-      "STRKUSDT",
-      "SUIUSDT",
       "NEARUSDT",
+      "WIFUSDT",
+      "SUIUSDT",
       "LITUSDT",
-      "ASTERUSDT",
+      "STRKUSDT",
       "INJUSDT",
-      "FILUSDT",
-      "ETHUSDT",
+      "ASTERUSDT",
       "PYTHUSDT",
+      "FILUSDT",
       "ENAUSDT",
+      "ETHUSDT",
+      "AEROUSDT",
       "SOLUSDT",
       "DOGEUSDT",
-      "GALAUSDT",
       "FETUSDT",
-      "AEROUSDT",
-      "ADAUSDT",
-      "AVAXUSDT"
+      "ALGOUSDT",
+      "GALAUSDT",
+      "AVAXUSDT",
+      "ADAUSDT"
     ]
   }
 }
