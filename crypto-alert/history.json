@@ -8211,8 +8211,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-04T10:00:44+00:00",
-    "shortlist_count": 9,
+    "time": "2026-12-04T10:02:40+00:00",
+    "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "BULLAUSDT",
@@ -8220,10 +8220,11 @@
       "ALGOUSDT",
       "STRKUSDT",
       "INJUSDT",
-      "AGTUSDT",
       "STABLEUSDT",
+      "NEARUSDT",
+      "AGTUSDT",
       "TRUMPUSDT",
-      "NEARUSDT"
+      "WIFUSDT"
     ]
   }
 }
