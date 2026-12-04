@@ -8211,8 +8211,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-04T13:01:00+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-04T13:02:29+00:00",
+    "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
       "ZECUSDT",
@@ -8222,13 +8222,11 @@
       "TRUMPUSDT",
       "NEARUSDT",
       "WIFUSDT",
-      "SUIUSDT",
       "LITUSDT",
-      "INJUSDT",
-      "ETHUSDT",
+      "SUIUSDT",
       "ASTERUSDT",
-      "DOGEUSDT",
-      "SOLUSDT"
+      "ETHUSDT",
+      "DOGEUSDT"
     ]
   }
 }
