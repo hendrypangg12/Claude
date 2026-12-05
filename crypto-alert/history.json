@@ -8259,14 +8259,15 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-05T15:22:40+00:00",
-    "shortlist_count": 4,
+    "time": "2026-12-05T15:24:33+00:00",
+    "shortlist_count": 5,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
-      "UAIUSDT",
       "BTWUSDT",
-      "ALGOUSDT"
+      "ALGOUSDT",
+      "UAIUSDT",
+      "VVVUSDT"
     ]
   }
 }
