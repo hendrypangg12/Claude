@@ -8283,18 +8283,24 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-05T22:46:26+00:00",
-    "shortlist_count": 8,
+    "time": "2026-12-05T22:48:29+00:00",
+    "shortlist_count": 14,
     "confirmed_count": 0,
     "symbols": [
-      "STRKUSDT",
       "CKBUSDT",
+      "STRKUSDT",
       "UAIUSDT",
       "ALGOUSDT",
-      "HBARUSDT",
       "CTUSDT",
+      "HBARUSDT",
+      "BLESSUSDT",
       "VVVUSDT",
-      "XLMUSDT"
+      "XLMUSDT",
+      "GRAMUSDT",
+      "EVAAUSDT",
+      "ASTERUSDT",
+      "ETHFIUSDT",
+      "TRUMPUSDT"
     ]
   }
 }
