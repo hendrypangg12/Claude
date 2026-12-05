@@ -2,6 +2,17 @@
   "brand": "storykantor",
   "posts": [
     {
+      "id": "2026-12-06_03-51-17",
+      "date": "2026-12-06",
+      "time": "03:51",
+      "label": "STORY KANTOR",
+      "title": "Yang penting bukan seberapa lama di kantor, tapi seberapa dihargai.",
+      "tanggal_berita": "",
+      "sumber": "",
+      "slides": 1,
+      "reel": true
+    },
+    {
       "id": "2026-12-05_21-41-21",
       "date": "2026-12-05",
       "time": "21:41",
@@ -143,17 +154,6 @@
       "sumber": "",
       "slides": 1,
       "reel": false
-    },
-    {
-      "id": "2026-12-02_07-17-57",
-      "date": "2026-12-02",
-      "time": "07:17",
-      "label": "STORY KANTOR",
-      "title": "Yang paling sibuk belum tentu paling kerja, kadang cuma paling jago keliatan sibuk.",
-      "tanggal_berita": "",
-      "sumber": "",
-      "slides": 1,
-      "reel": true
     }
   ]
 }
