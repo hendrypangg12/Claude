@@ -8303,12 +8303,13 @@
       "funding_rate": -0.503,
       "orderbook_ratio": 1.3815202680141656,
       "time": "2026-12-06T01:00:41+00:00",
-      "outcome": null
+      "outcome": "sl_hit",
+      "outcome_time": "2026-12-06T01:18:40+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-06T01:16:27+00:00",
-    "shortlist_count": 22,
+    "time": "2026-12-06T01:18:40+00:00",
+    "shortlist_count": 24,
     "confirmed_count": 0,
     "symbols": [
       "CKBUSDT",
@@ -8329,10 +8330,12 @@
       "PYTHUSDT",
       "APTUSDT",
       "TIAUSDT",
-      "GALAUSDT",
-      "ADAUSDT",
+      "KASUSDT",
       "WLDUSDT",
-      "KASUSDT"
+      "SOMIUSDT",
+      "ADAUSDT",
+      "TAOUSDT",
+      "GALAUSDT"
     ]
   }
 }
