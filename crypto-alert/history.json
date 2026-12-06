@@ -8308,15 +8308,15 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-06T09:46:29+00:00",
-    "shortlist_count": 19,
+    "time": "2026-12-06T09:48:27+00:00",
+    "shortlist_count": 18,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
       "CKBUSDT",
       "ALGOUSDT",
-      "FIGHTUSDT",
       "AKEUSDT",
+      "FIGHTUSDT",
       "BLESSUSDT",
       "HBARUSDT",
       "IDOLUSDT",
@@ -8328,9 +8328,8 @@
       "HYPEUSDT",
       "CTUSDT",
       "GALAUSDT",
-      "WUSDT",
       "WIFUSDT",
-      "AEROUSDT"
+      "WUSDT"
     ]
   }
 }
