@@ -8308,8 +8308,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-06T03:24:26+00:00",
-    "shortlist_count": 18,
+    "time": "2026-12-06T03:26:32+00:00",
+    "shortlist_count": 20,
     "confirmed_count": 0,
     "symbols": [
       "CKBUSDT",
@@ -8318,18 +8318,20 @@
       "ALGOUSDT",
       "ASTERUSDT",
       "HBARUSDT",
-      "CTUSDT",
       "GRAMUSDT",
+      "CTUSDT",
       "XLMUSDT",
       "WIFUSDT",
       "KASUSDT",
       "GRVTUSDT",
       "FIGHTUSDT",
-      "LITUSDT",
       "APTUSDT",
+      "LITUSDT",
       "SOMIUSDT",
       "AEROUSDT",
-      "SOLUSDT"
+      "RIVERUSDT",
+      "SOLUSDT",
+      "ENAUSDT"
     ]
   }
 }
