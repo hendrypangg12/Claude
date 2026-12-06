@@ -8308,8 +8308,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-06T01:22:29+00:00",
-    "shortlist_count": 20,
+    "time": "2026-12-06T01:24:57+00:00",
+    "shortlist_count": 23,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
@@ -8326,12 +8326,15 @@
       "WIFUSDT",
       "GRVTUSDT",
       "ENAUSDT",
-      "ATOMUSDT",
-      "PYTHUSDT",
-      "APTUSDT",
       "SOMIUSDT",
+      "ATOMUSDT",
+      "APTUSDT",
+      "PYTHUSDT",
+      "TIAUSDT",
       "KASUSDT",
-      "TIAUSDT"
+      "WLDUSDT",
+      "FIGHTUSDT",
+      "ADAUSDT"
     ]
   }
 }
