@@ -8308,22 +8308,23 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-06T08:56:34+00:00",
-    "shortlist_count": 12,
+    "time": "2026-12-06T08:58:25+00:00",
+    "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
       "CKBUSDT",
       "ALGOUSDT",
-      "AKEUSDT",
       "BLESSUSDT",
+      "AKEUSDT",
       "HBARUSDT",
       "ASTERUSDT",
       "XLMUSDT",
-      "KASUSDT",
       "GRAMUSDT",
+      "KASUSDT",
       "GRVTUSDT",
-      "CTUSDT"
+      "CTUSDT",
+      "FIGHTUSDT"
     ]
   }
 }
