@@ -8327,44 +8327,45 @@
       "funding_rate": -0.001,
       "orderbook_ratio": 1.9958399143942918,
       "time": "2026-12-06T15:50:49+00:00",
-      "outcome": null
+      "outcome": "sl_hit",
+      "outcome_time": "2026-12-06T15:58:30+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-06T15:56:26+00:00",
+    "time": "2026-12-06T15:58:30+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
       "KASUSDT",
-      "GALAUSDT",
       "INJUSDT",
+      "GALAUSDT",
       "AKEUSDT",
       "WIFUSDT",
       "BCHUSDT",
       "BLESSUSDT",
       "DOGEUSDT",
       "RUNEUSDT",
-      "BULLAUSDT",
       "WUSDT",
       "NEARUSDT",
-      "WLDUSDT",
       "HBARUSDT",
+      "WLDUSDT",
+      "BULLAUSDT",
       "TIAUSDT",
-      "AEROUSDT",
       "PYTHUSDT",
+      "AEROUSDT",
       "SOLUSDT",
       "XLMUSDT",
       "UNIUSDT",
+      "ALGOUSDT",
       "TRUMPUSDT",
       "SUIUSDT",
-      "PENDLEUSDT",
       "TAOUSDT",
+      "PENDLEUSDT",
       "ENAUSDT",
-      "ETHUSDT",
       "PUMPUSDT",
-      "ALGOUSDT",
-      "DOTUSDT"
+      "BSBUSDT",
+      "ETHUSDT"
     ]
   }
 }
