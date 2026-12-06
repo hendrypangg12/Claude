@@ -8308,12 +8308,12 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-06T02:04:28+00:00",
+    "time": "2026-12-06T02:06:29+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
-      "STRKUSDT",
       "CKBUSDT",
+      "STRKUSDT",
       "ALGOUSDT",
       "BLESSUSDT",
       "HBARUSDT",
@@ -8324,24 +8324,24 @@
       "XLMUSDT",
       "CTUSDT",
       "TRUMPUSDT",
+      "GRVTUSDT",
       "APTUSDT",
       "ENAUSDT",
       "KASUSDT",
-      "GRVTUSDT",
-      "PYTHUSDT",
       "ATOMUSDT",
-      "WLDUSDT",
-      "TIAUSDT",
+      "PYTHUSDT",
       "WUSDT",
-      "ARBUSDT",
-      "SOLUSDT",
+      "WLDUSDT",
       "SOMIUSDT",
-      "TAOUSDT",
-      "SUIUSDT",
+      "TIAUSDT",
+      "ARBUSDT",
       "GALAUSDT",
+      "SOLUSDT",
+      "TAOUSDT",
+      "LITUSDT",
+      "SUIUSDT",
       "ADAUSDT",
-      "NEARUSDT",
-      "LITUSDT"
+      "NEARUSDT"
     ]
   }
 }
