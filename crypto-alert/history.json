@@ -8308,8 +8308,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-06T06:58:26+00:00",
-    "shortlist_count": 9,
+    "time": "2026-12-06T07:00:44+00:00",
+    "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
@@ -8317,10 +8317,11 @@
       "ALGOUSDT",
       "ASTERUSDT",
       "HBARUSDT",
-      "XLMUSDT",
-      "GRAMUSDT",
       "CTUSDT",
-      "SOMIUSDT"
+      "GRAMUSDT",
+      "XLMUSDT",
+      "SOMIUSDT",
+      "KASUSDT"
     ]
   }
 }
