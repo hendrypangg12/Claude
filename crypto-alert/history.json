@@ -8308,29 +8308,31 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-06T10:40:41+00:00",
-    "shortlist_count": 19,
+    "time": "2026-12-06T10:42:30+00:00",
+    "shortlist_count": 21,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
       "CKBUSDT",
       "AKEUSDT",
       "ALGOUSDT",
-      "BLESSUSDT",
       "KASUSDT",
+      "BLESSUSDT",
       "HBARUSDT",
-      "GRAMUSDT",
       "HYPEUSDT",
+      "GRAMUSDT",
       "INJUSDT",
-      "CTUSDT",
       "XLMUSDT",
-      "WUSDT",
-      "AEROUSDT",
-      "BCHUSDT",
-      "IDOLUSDT",
-      "ASTERUSDT",
+      "CTUSDT",
       "GALAUSDT",
-      "SOLUSDT"
+      "AEROUSDT",
+      "WUSDT",
+      "BCHUSDT",
+      "ASTERUSDT",
+      "SOLUSDT",
+      "IDOLUSDT",
+      "WIFUSDT",
+      "TAOUSDT"
     ]
   }
 }
