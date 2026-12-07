@@ -8356,7 +8356,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-07T13:38:25+00:00",
+    "time": "2026-12-07T13:40:33+00:00",
     "shortlist_count": 11,
     "confirmed_count": 0,
     "symbols": [
@@ -8367,10 +8367,10 @@
       "BSBUSDT",
       "GRVTUSDT",
       "BCHUSDT",
-      "BLESSUSDT",
-      "XLMUSDT",
       "ATOMUSDT",
-      "LTCUSDT"
+      "XLMUSDT",
+      "LTCUSDT",
+      "BLESSUSDT"
     ]
   }
 }
