@@ -8351,33 +8351,35 @@
       "funding_rate": 0.052,
       "orderbook_ratio": 0.7793053754143249,
       "time": "2026-12-07T11:40:32+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-07T11:50:38+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-07T11:48:24+00:00",
-    "shortlist_count": 19,
+    "time": "2026-12-07T11:50:38+00:00",
+    "shortlist_count": 20,
     "confirmed_count": 0,
     "symbols": [
       "POWERUSDT",
       "PIEVERSEUSDT",
       "BULLAUSDT",
       "KASUSDT",
-      "BCHUSDT",
       "RIVERUSDT",
-      "BSBUSDT",
+      "BCHUSDT",
       "ATOMUSDT",
+      "BSBUSDT",
+      "BLESSUSDT",
       "XRPUSDT",
       "DOGEUSDT",
-      "LTCUSDT",
       "XLMUSDT",
-      "BLESSUSDT",
-      "RUNEUSDT",
+      "LTCUSDT",
       "BTCUSDT",
+      "RUNEUSDT",
       "ADAUSDT",
       "GALAUSDT",
       "ETHUSDT",
-      "WUSDT"
+      "WUSDT",
+      "WIFUSDT"
     ]
   }
 }
