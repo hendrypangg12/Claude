@@ -8356,13 +8356,13 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-07T22:14:25+00:00",
-    "shortlist_count": 11,
+    "time": "2026-12-07T22:16:27+00:00",
+    "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
       "BLESSUSDT",
-      "PONSUSDT",
       "GRVTUSDT",
+      "PONSUSDT",
       "FIGHTUSDT",
       "PIEVERSEUSDT",
       "BSBUSDT",
@@ -8370,7 +8370,8 @@
       "XPLUSDT",
       "RIVERUSDT",
       "CTUSDT",
-      "XLMUSDT"
+      "XLMUSDT",
+      "BCHUSDT"
     ]
   }
 }
