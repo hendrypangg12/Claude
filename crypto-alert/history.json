@@ -8355,9 +8355,9 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-07T11:40:32+00:00",
-    "shortlist_count": 22,
-    "confirmed_count": 1,
+    "time": "2026-12-07T11:42:28+00:00",
+    "shortlist_count": 20,
+    "confirmed_count": 0,
     "symbols": [
       "POWERUSDT",
       "PIEVERSEUSDT",
@@ -8365,22 +8365,20 @@
       "KASUSDT",
       "BLESSUSDT",
       "BCHUSDT",
+      "RIVERUSDT",
       "XRPUSDT",
       "DOGEUSDT",
       "ATOMUSDT",
-      "RIVERUSDT",
       "BSBUSDT",
-      "XLMUSDT",
       "LTCUSDT",
+      "XLMUSDT",
       "BTCUSDT",
       "GALAUSDT",
       "ADAUSDT",
       "ETHUSDT",
       "RUNEUSDT",
       "WUSDT",
-      "WIFUSDT",
-      "WLDUSDT",
-      "AVAXUSDT"
+      "WIFUSDT"
     ]
   }
 }
