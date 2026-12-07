@@ -2,6 +2,17 @@
   "brand": "storykantor",
   "posts": [
     {
+      "id": "2026-12-08_00-30-45",
+      "date": "2026-12-08",
+      "time": "00:30",
+      "label": "STORY KANTOR",
+      "title": "Kerja giat bertahun-tahun, jabatan gitu-gitu aja.",
+      "tanggal_berita": "",
+      "sumber": "",
+      "slides": 1,
+      "reel": true
+    },
+    {
       "id": "2026-12-07_17-30-27",
       "date": "2026-12-07",
       "time": "17:30",
@@ -143,17 +154,6 @@
       "sumber": "",
       "slides": 1,
       "reel": false
-    },
-    {
-      "id": "2026-12-04_09-58-55",
-      "date": "2026-12-04",
-      "time": "09:58",
-      "label": "STORY KANTOR",
-      "title": "Kantor minta inisiatif, giliran inisiatif salah malah disalahin sendirian.",
-      "tanggal_berita": "",
-      "sumber": "",
-      "slides": 1,
-      "reel": true
     }
   ]
 }
