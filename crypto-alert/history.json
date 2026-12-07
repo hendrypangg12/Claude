@@ -8332,7 +8332,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-07T01:12:49+00:00",
+    "time": "2026-12-07T01:14:24+00:00",
     "shortlist_count": 29,
     "confirmed_count": 0,
     "symbols": [
@@ -8342,8 +8342,8 @@
       "AKEUSDT",
       "BCHUSDT",
       "WUSDT",
-      "RUNEUSDT",
       "GALAUSDT",
+      "RUNEUSDT",
       "INJUSDT",
       "DOGEUSDT",
       "LTCUSDT",
@@ -8351,11 +8351,11 @@
       "CAKEUSDT",
       "PUMPUSDT",
       "WLDUSDT",
-      "BTCUSDT",
       "BNBUSDT",
-      "PENDLEUSDT",
-      "PYTHUSDT",
       "ETHUSDT",
+      "BTCUSDT",
+      "PYTHUSDT",
+      "PENDLEUSDT",
       "UNIUSDT",
       "TAOUSDT",
       "ATOMUSDT",
@@ -8363,8 +8363,8 @@
       "AVAXUSDT",
       "WIFUSDT",
       "ADAUSDT",
-      "AEROUSDT",
-      "FILUSDT"
+      "FILUSDT",
+      "AEROUSDT"
     ]
   }
 }
