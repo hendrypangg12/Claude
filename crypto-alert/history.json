@@ -8380,8 +8380,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-08T16:58:32+00:00",
-    "shortlist_count": 12,
+    "time": "2026-12-08T17:01:03+00:00",
+    "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
       "TRUSTUSDT",
@@ -8393,9 +8393,10 @@
       "KAITOUSDT",
       "DOSUSDT",
       "NEARUSDT",
+      "RUNEUSDT",
       "SOMIUSDT",
-      "PONSUSDT",
-      "RUNEUSDT"
+      "GRVTUSDT",
+      "PONSUSDT"
     ]
   }
 }
