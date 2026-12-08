@@ -8380,16 +8380,17 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-08T10:38:28+00:00",
+    "time": "2026-12-08T10:40:33+00:00",
     "shortlist_count": 18,
     "confirmed_count": 0,
     "symbols": [
       "ZETAUSDT",
+      "LYNUSDT",
       "APEUSDT",
       "RIVERUSDT",
+      "FIGHTUSDT",
       "GRVTUSDT",
       "AKEUSDT",
-      "FIGHTUSDT",
       "PONSUSDT",
       "XPLUSDT",
       "BSBUSDT",
@@ -8397,11 +8398,10 @@
       "BLESSUSDT",
       "DOSUSDT",
       "KASUSDT",
-      "PIEVERSEUSDT",
-      "NEARUSDT",
       "RUNEUSDT",
       "TRUTHUSDT",
-      "DOTUSDT"
+      "NEARUSDT",
+      "PIEVERSEUSDT"
     ]
   }
 }
