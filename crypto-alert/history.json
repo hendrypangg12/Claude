@@ -8380,7 +8380,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-08T14:50:37+00:00",
+    "time": "2026-12-08T14:52:35+00:00",
     "shortlist_count": 18,
     "confirmed_count": 0,
     "symbols": [
@@ -8393,15 +8393,15 @@
       "KAITOUSDT",
       "GRVTUSDT",
       "PONSUSDT",
-      "BTWUSDT",
       "AKEUSDT",
+      "BTWUSDT",
       "NEARUSDT",
       "CTUSDT",
-      "KASUSDT",
       "RUNEUSDT",
-      "STRKUSDT",
+      "KASUSDT",
       "BSBUSDT",
-      "EVAAUSDT"
+      "EVAAUSDT",
+      "STRKUSDT"
     ]
   }
 }
