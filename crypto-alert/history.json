@@ -8375,11 +8375,12 @@
       "funding_rate": 0.005,
       "orderbook_ratio": 0.12784382346447512,
       "time": "2026-12-08T07:44:26+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-08T07:56:26+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-08T07:54:29+00:00",
+    "time": "2026-12-08T07:56:26+00:00",
     "shortlist_count": 15,
     "confirmed_count": 0,
     "symbols": [
@@ -8388,16 +8389,16 @@
       "GRVTUSDT",
       "BLESSUSDT",
       "FIGHTUSDT",
+      "RIVERUSDT",
       "PONSUSDT",
       "PIEVERSEUSDT",
-      "RIVERUSDT",
       "XPLUSDT",
       "KAITOUSDT",
       "BSBUSDT",
       "TRUTHUSDT",
       "DOSUSDT",
-      "KASUSDT",
-      "CTUSDT"
+      "CTUSDT",
+      "KASUSDT"
     ]
   }
 }
