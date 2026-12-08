@@ -8404,24 +8404,23 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-08T23:42:29+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-08T23:44:28+00:00",
+    "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
       "EDENUSDT",
       "TRUSTUSDT",
-      "RIVERUSDT",
       "ENAUSDT",
+      "RIVERUSDT",
       "ZETAUSDT",
       "LYNUSDT",
       "EVAAUSDT",
       "AKEUSDT",
       "SOMIUSDT",
       "GRVTUSDT",
-      "DOSUSDT",
-      "CTUSDT",
       "4USDT",
-      "APEUSDT"
+      "CTUSDT",
+      "DOSUSDT"
     ]
   }
 }
