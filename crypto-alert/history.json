@@ -8380,21 +8380,20 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-08T21:44:33+00:00",
-    "shortlist_count": 11,
+    "time": "2026-12-08T21:46:43+00:00",
+    "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "TRUSTUSDT",
-      "RIVERUSDT",
       "ENAUSDT",
+      "RIVERUSDT",
       "LYNUSDT",
       "AKEUSDT",
-      "SOMIUSDT",
       "EVAAUSDT",
+      "SOMIUSDT",
       "APEUSDT",
       "GRVTUSDT",
-      "NEARUSDT",
-      "ZECUSDT"
+      "NEARUSDT"
     ]
   }
 }
