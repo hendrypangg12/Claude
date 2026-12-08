@@ -8380,8 +8380,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-08T20:10:41+00:00",
-    "shortlist_count": 11,
+    "time": "2026-12-08T20:12:29+00:00",
+    "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
       "TRUSTUSDT",
@@ -8394,7 +8394,9 @@
       "DOSUSDT",
       "APEUSDT",
       "EVAAUSDT",
-      "4USDT"
+      "4USDT",
+      "ZECUSDT",
+      "RUNEUSDT"
     ]
   }
 }
