@@ -8356,8 +8356,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-08T05:00:41+00:00",
-    "shortlist_count": 13,
+    "time": "2026-12-08T05:02:39+00:00",
+    "shortlist_count": 15,
     "confirmed_count": 0,
     "symbols": [
       "BLESSUSDT",
@@ -8367,12 +8367,14 @@
       "KAITOUSDT",
       "PONSUSDT",
       "BSBUSDT",
-      "RIVERUSDT",
-      "DOSUSDT",
       "STRKUSDT",
+      "RIVERUSDT",
       "XPLUSDT",
+      "DOSUSDT",
       "CTUSDT",
-      "TRUTHUSDT"
+      "TRUTHUSDT",
+      "NEARUSDT",
+      "KASUSDT"
     ]
   }
 }
