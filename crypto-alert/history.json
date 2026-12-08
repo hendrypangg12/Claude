@@ -8380,7 +8380,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-08T14:54:33+00:00",
+    "time": "2026-12-08T14:58:14+00:00",
     "shortlist_count": 17,
     "confirmed_count": 0,
     "symbols": [
@@ -8395,12 +8395,12 @@
       "PONSUSDT",
       "AKEUSDT",
       "BTWUSDT",
-      "NEARUSDT",
       "CTUSDT",
-      "STRKUSDT",
-      "RUNEUSDT",
+      "NEARUSDT",
       "KASUSDT",
-      "EVAAUSDT"
+      "EVAAUSDT",
+      "RUNEUSDT",
+      "STRKUSDT"
     ]
   }
 }
