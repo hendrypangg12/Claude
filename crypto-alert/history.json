@@ -41,7 +41,7 @@
     "龙虾USDT": "2026-10-08T23:26:28+00:00",
     "BLUAIUSDT": "2026-08-14T09:44:33+00:00",
     "SQDUSDT": "2026-08-11T04:22:25+00:00",
-    "EDENUSDT": "2026-08-13T23:02:30+00:00",
+    "EDENUSDT": "2026-12-09T03:28:31+00:00",
     "HUSDT": "2026-08-15T01:02:32+00:00",
     "ROBOUSDT": "2026-08-15T02:18:27+00:00",
     "VELVETUSDT": "2026-11-27T16:20:30+00:00",
@@ -8426,12 +8426,35 @@
       "time": "2026-12-09T01:34:28+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-09T01:46:33+00:00"
+    },
+    {
+      "symbol": "EDENUSDT",
+      "pct": 13.43,
+      "price": 0.09846,
+      "quote_volume": 228917.70114,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM-HIGH (historis ~62% win rate dari backtest, n=13)",
+      "vol_ratio": 0.4472114602243075,
+      "retrace_pct": 3.4705882352941058,
+      "wick_ratio": 0.353246753246754,
+      "rsi": 67.2783446771811,
+      "divergence": false,
+      "vol_spike": 1.0894402689853278,
+      "btc_pct": -0.4762987645151469,
+      "sl": 0.10302,
+      "tp1": 0.09738543999999999,
+      "tp2": 0.09453456,
+      "tp3": 0.08992,
+      "funding_rate": 0.001,
+      "orderbook_ratio": 1.4116144506261787,
+      "time": "2026-12-09T03:28:31+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-09T03:26:27+00:00",
-    "shortlist_count": 11,
-    "confirmed_count": 0,
+    "time": "2026-12-09T03:28:31+00:00",
+    "shortlist_count": 9,
+    "confirmed_count": 1,
     "symbols": [
       "EDENUSDT",
       "TRUSTUSDT",
@@ -8440,10 +8463,8 @@
       "FIGHTUSDT",
       "RIVERUSDT",
       "LYNUSDT",
-      "CTUSDT",
       "APEUSDT",
-      "4USDT",
-      "DOSUSDT"
+      "CTUSDT"
     ]
   }
 }
