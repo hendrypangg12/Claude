@@ -8405,8 +8405,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-09T00:40:40+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-09T00:42:34+00:00",
+    "shortlist_count": 16,
     "confirmed_count": 0,
     "symbols": [
       "EDENUSDT",
@@ -8419,10 +8419,12 @@
       "AKEUSDT",
       "APEUSDT",
       "GRVTUSDT",
-      "CTUSDT",
-      "SOMIUSDT",
       "4USDT",
-      "ACNUSDT"
+      "SOMIUSDT",
+      "CTUSDT",
+      "PENDLEUSDT",
+      "ACNUSDT",
+      "RUNEUSDT"
     ]
   }
 }
