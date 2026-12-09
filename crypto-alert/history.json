@@ -8477,8 +8477,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-09T15:50:38+00:00",
-    "shortlist_count": 29,
+    "time": "2026-12-09T15:52:27+00:00",
+    "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
       "IOTXUSDT",
@@ -8493,23 +8493,24 @@
       "IOUSDT",
       "ZROUSDT",
       "HYPEUSDT",
+      "AGTUSDT",
       "BTCUSDT",
       "ETHUSDT",
-      "AGTUSDT",
       "SOLUSDT",
       "PUMPUSDT",
+      "PENDLEUSDT",
+      "ZECUSDT",
       "BNBUSDT",
       "CAKEUSDT",
-      "PENDLEUSDT",
       "SOMIUSDT",
       "DOSUSDT",
-      "ZECUSDT",
       "XRPUSDT",
-      "LITUSDT",
       "DOGEUSDT",
-      "FILUSDT",
+      "LITUSDT",
+      "INJUSDT",
       "AVAXUSDT",
-      "INJUSDT"
+      "FILUSDT",
+      "ETHFIUSDT"
     ]
   }
 }
