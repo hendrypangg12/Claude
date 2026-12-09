@@ -133,7 +133,7 @@
     "RIVERUSDT": "2026-12-03T10:52:29+00:00",
     "STRKUSDT": "2026-12-06T15:50:49+00:00",
     "CKBUSDT": "2026-12-06T01:00:41+00:00",
-    "TRUSTUSDT": "2026-12-08T22:52:38+00:00"
+    "TRUSTUSDT": "2026-12-09T06:26:30+00:00"
   },
   "alerts": [
     {
@@ -8450,12 +8450,35 @@
       "time": "2026-12-09T03:28:31+00:00",
       "outcome": "tp1_hit",
       "outcome_time": "2026-12-09T03:36:27+00:00"
+    },
+    {
+      "symbol": "TRUSTUSDT",
+      "pct": 13.64,
+      "price": 0.0776,
+      "quote_volume": 378598.75901,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM-HIGH (historis ~62% win rate dari backtest, n=13)",
+      "vol_ratio": 0.5018965723809484,
+      "retrace_pct": 0.9066530455880504,
+      "wick_ratio": 0.0,
+      "rsi": 73.42962206865946,
+      "divergence": false,
+      "vol_spike": 0.11893183888704859,
+      "btc_pct": 0.15447254168540045,
+      "sl": 0.0790931,
+      "tp1": 0.0747192,
+      "tp2": 0.0725008,
+      "tp3": 0.06891,
+      "funding_rate": 0.007,
+      "orderbook_ratio": 0.7725317667680521,
+      "time": "2026-12-09T06:26:30+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-09T06:24:31+00:00",
+    "time": "2026-12-09T06:26:30+00:00",
     "shortlist_count": 9,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "symbols": [
       "EDENUSDT",
       "TRUSTUSDT",
@@ -8464,8 +8487,8 @@
       "ENAUSDT",
       "RIVERUSDT",
       "FIGHTUSDT",
-      "CTUSDT",
-      "4USDT"
+      "4USDT",
+      "CTUSDT"
     ]
   }
 }
