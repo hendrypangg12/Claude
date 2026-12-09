@@ -8477,33 +8477,34 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-09T17:04:26+00:00",
-    "shortlist_count": 23,
+    "time": "2026-12-09T17:06:28+00:00",
+    "shortlist_count": 24,
     "confirmed_count": 0,
     "symbols": [
       "IOTXUSDT",
       "FIGHTUSDT",
-      "EDENUSDT",
       "LYNUSDT",
+      "EDENUSDT",
       "AEROUSDT",
       "ENAUSDT",
       "IOUSDT",
       "APEUSDT",
-      "HYPEUSDT",
       "BTCUSDT",
+      "HYPEUSDT",
       "AGTUSDT",
-      "SOMIUSDT",
       "DOSUSDT",
+      "SOMIUSDT",
       "ETHUSDT",
       "TRUSTUSDT",
       "PUMPUSDT",
       "ZROUSDT",
       "PENDLEUSDT",
-      "INJUSDT",
-      "CAKEUSDT",
       "BNBUSDT",
       "SOLUSDT",
-      "LITUSDT"
+      "CAKEUSDT",
+      "INJUSDT",
+      "LITUSDT",
+      "AVAXUSDT"
     ]
   }
 }
