@@ -8477,7 +8477,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-09T21:34:32+00:00",
+    "time": "2026-12-09T21:36:28+00:00",
     "shortlist_count": 16,
     "confirmed_count": 0,
     "symbols": [
@@ -8492,11 +8492,11 @@
       "LYNUSDT",
       "SOMIUSDT",
       "ZROUSDT",
-      "AEROUSDT",
       "BTCUSDT",
       "HYPEUSDT",
-      "IOUSDT",
-      "ETHUSDT"
+      "AEROUSDT",
+      "ETHUSDT",
+      "IOUSDT"
     ]
   }
 }
