@@ -8477,17 +8477,17 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-10T12:04:26+00:00",
-    "shortlist_count": 18,
+    "time": "2026-12-10T12:06:42+00:00",
+    "shortlist_count": 16,
     "confirmed_count": 0,
     "symbols": [
       "SKYAIUSDT",
       "BTWUSDT",
       "APEUSDT",
-      "EDENUSDT",
       "LITUSDT",
-      "FETUSDT",
+      "EDENUSDT",
       "ALLOUSDT",
+      "FETUSDT",
       "FIGHTUSDT",
       "AEROUSDT",
       "IOUSDT",
@@ -8496,9 +8496,7 @@
       "TRUMPUSDT",
       "DOTUSDT",
       "ZECUSDT",
-      "GRVTUSDT",
-      "HYPEUSDT",
-      "FILUSDT"
+      "HYPEUSDT"
     ]
   }
 }
