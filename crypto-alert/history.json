@@ -8477,8 +8477,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-10T19:22:34+00:00",
-    "shortlist_count": 7,
+    "time": "2026-12-10T19:24:28+00:00",
+    "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "POWERUSDT",
@@ -8487,7 +8487,10 @@
       "FIGHTUSDT",
       "XPLUSDT",
       "LITUSDT",
-      "STRKUSDT"
+      "STRKUSDT",
+      "BLESSUSDT",
+      "PYTHUSDT",
+      "WIFUSDT"
     ]
   }
 }
