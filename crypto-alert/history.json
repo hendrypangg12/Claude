@@ -8477,8 +8477,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-10T08:38:34+00:00",
-    "shortlist_count": 16,
+    "time": "2026-12-10T08:40:34+00:00",
+    "shortlist_count": 17,
     "confirmed_count": 0,
     "symbols": [
       "IOTXUSDT",
@@ -8492,11 +8492,12 @@
       "AEROUSDT",
       "IOUSDT",
       "GRVTUSDT",
-      "DOTUSDT",
       "ZROUSDT",
+      "DOTUSDT",
       "TRUMPUSDT",
       "PUMPUSDT",
-      "PYTHUSDT"
+      "PYTHUSDT",
+      "CRVUSDT"
     ]
   }
 }
