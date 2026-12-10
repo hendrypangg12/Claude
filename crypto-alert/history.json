@@ -8477,18 +8477,20 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-10T19:04:31+00:00",
-    "shortlist_count": 8,
+    "time": "2026-12-10T19:08:29+00:00",
+    "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "POWERUSDT",
+      "EDENUSDT",
       "APEUSDT",
       "FIGHTUSDT",
-      "EDENUSDT",
-      "XPLUSDT",
       "EVAAUSDT",
+      "XPLUSDT",
       "LITUSDT",
-      "FETUSDT"
+      "STRKUSDT",
+      "FETUSDT",
+      "PYTHUSDT"
     ]
   }
 }
