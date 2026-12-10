@@ -8477,25 +8477,26 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-10T09:16:27+00:00",
-    "shortlist_count": 15,
+    "time": "2026-12-10T09:18:28+00:00",
+    "shortlist_count": 16,
     "confirmed_count": 0,
     "symbols": [
       "IOTXUSDT",
       "EDENUSDT",
-      "ALLOUSDT",
       "BTWUSDT",
+      "ALLOUSDT",
       "APEUSDT",
-      "SKYAIUSDT",
       "LITUSDT",
       "FETUSDT",
+      "SKYAIUSDT",
       "AEROUSDT",
       "IOUSDT",
       "GRVTUSDT",
       "DOTUSDT",
-      "TRUMPUSDT",
       "PUMPUSDT",
-      "ZROUSDT"
+      "ZROUSDT",
+      "TRUMPUSDT",
+      "RIVERUSDT"
     ]
   }
 }
