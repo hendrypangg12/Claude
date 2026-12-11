@@ -8521,11 +8521,12 @@
       "funding_rate": 0.093,
       "orderbook_ratio": 0.4550108384822881,
       "time": "2026-12-11T18:16:29+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-11T18:26:42+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-11T18:24:31+00:00",
+    "time": "2026-12-11T18:26:42+00:00",
     "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
@@ -8536,12 +8537,12 @@
       "PORTALUSDT",
       "LTCUSDT",
       "AKEUSDT",
-      "APEUSDT",
       "BULLAUSDT",
+      "APEUSDT",
       "AEROUSDT",
-      "FIGHTUSDT",
       "BSBUSDT",
-      "ALGOUSDT"
+      "ALGOUSDT",
+      "FIGHTUSDT"
     ]
   }
 }
