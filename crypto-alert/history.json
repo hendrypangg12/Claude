@@ -8477,16 +8477,17 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-11T02:04:29+00:00",
-    "shortlist_count": 6,
+    "time": "2026-12-11T02:06:40+00:00",
+    "shortlist_count": 7,
     "confirmed_count": 0,
     "symbols": [
       "POWERUSDT",
       "EVAAUSDT",
       "APEUSDT",
-      "EDENUSDT",
       "FIGHTUSDT",
-      "BSBUSDT"
+      "EDENUSDT",
+      "BSBUSDT",
+      "STRKUSDT"
     ]
   }
 }
