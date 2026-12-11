@@ -133,7 +133,8 @@
     "RIVERUSDT": "2026-12-03T10:52:29+00:00",
     "STRKUSDT": "2026-12-06T15:50:49+00:00",
     "CKBUSDT": "2026-12-06T01:00:41+00:00",
-    "TRUSTUSDT": "2026-12-09T06:26:30+00:00"
+    "TRUSTUSDT": "2026-12-09T06:26:30+00:00",
+    "PREDICTUSDT": "2026-12-11T16:20:37+00:00"
   },
   "alerts": [
     {
@@ -8474,12 +8475,35 @@
       "time": "2026-12-09T06:26:30+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-09T06:32:39+00:00"
+    },
+    {
+      "symbol": "PREDICTUSDT",
+      "pct": 14.66,
+      "price": 0.8364,
+      "quote_volume": 208120.6685,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM-HIGH (historis ~62% win rate dari backtest, n=13)",
+      "vol_ratio": 0.3364801245390925,
+      "retrace_pct": 1.4144271570014155,
+      "wick_ratio": 0.021978021978031764,
+      "rsi": 65.63766029343171,
+      "divergence": false,
+      "vol_spike": 0.298658763376603,
+      "btc_pct": 0.7432984533468291,
+      "sl": 0.8568840000000001,
+      "tp1": 0.806953,
+      "tp2": 0.781347,
+      "tp3": 0.7399,
+      "funding_rate": 0.005,
+      "orderbook_ratio": 0.9145487072945522,
+      "time": "2026-12-11T16:20:37+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-11T16:18:31+00:00",
+    "time": "2026-12-11T16:20:37+00:00",
     "shortlist_count": 12,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "symbols": [
       "PREDICTUSDT",
       "EVAAUSDT",
