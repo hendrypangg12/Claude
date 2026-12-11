@@ -8526,25 +8526,26 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-11T23:00:46+00:00",
-    "shortlist_count": 15,
+    "time": "2026-12-11T23:02:29+00:00",
+    "shortlist_count": 16,
     "confirmed_count": 0,
     "symbols": [
       "PREDICTUSDT",
       "BTWUSDT",
-      "EVAAUSDT",
       "RIVERUSDT",
+      "EVAAUSDT",
       "AKEUSDT",
       "LTCUSDT",
-      "BULLAUSDT",
-      "BSBUSDT",
-      "XPLUSDT",
       "TRUSTUSDT",
+      "BSBUSDT",
+      "BULLAUSDT",
+      "XPLUSDT",
       "DOSUSDT",
       "GRAMUSDT",
-      "FIGHTUSDT",
       "XLMUSDT",
-      "BCHUSDT"
+      "BCHUSDT",
+      "FIGHTUSDT",
+      "ENAUSDT"
     ]
   }
 }
