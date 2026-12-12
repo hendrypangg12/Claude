@@ -8550,29 +8550,28 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-12T15:00:44+00:00",
-    "shortlist_count": 19,
+    "time": "2026-12-12T15:02:25+00:00",
+    "shortlist_count": 18,
     "confirmed_count": 0,
     "symbols": [
       "RIVERUSDT",
-      "EVAAUSDT",
       "POWERUSDT",
       "XPLUSDT",
-      "LTCUSDT",
+      "EVAAUSDT",
       "BULLAUSDT",
-      "ZECUSDT",
-      "ENAUSDT",
+      "LTCUSDT",
+      "EDENUSDT",
       "TAOUSDT",
+      "ENAUSDT",
+      "ZECUSDT",
       "CTUSDT",
       "BTCUSDT",
       "AVAXUSDT",
-      "EDENUSDT",
-      "HYPEUSDT",
       "DOGEUSDT",
-      "BNBUSDT",
       "SUIUSDT",
+      "BNBUSDT",
       "LINKUSDT",
-      "ETHUSDT"
+      "HYPEUSDT"
     ]
   }
 }
