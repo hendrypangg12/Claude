@@ -8550,8 +8550,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-12T16:42:31+00:00",
-    "shortlist_count": 8,
+    "time": "2026-12-12T16:44:29+00:00",
+    "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "POWERUSDT",
@@ -8560,8 +8560,10 @@
       "LITUSDT",
       "EVAAUSDT",
       "EDENUSDT",
+      "ENAUSDT",
       "CTUSDT",
-      "ZECUSDT"
+      "ZECUSDT",
+      "AEROUSDT"
     ]
   }
 }
