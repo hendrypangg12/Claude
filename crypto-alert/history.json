@@ -8550,8 +8550,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-12T15:26:25+00:00",
-    "shortlist_count": 11,
+    "time": "2026-12-12T15:28:26+00:00",
+    "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
       "RIVERUSDT",
@@ -8561,10 +8561,11 @@
       "POWERUSDT",
       "LTCUSDT",
       "CTUSDT",
+      "LITUSDT",
       "TAOUSDT",
       "BTCUSDT",
-      "LITUSDT",
-      "ENAUSDT"
+      "ENAUSDT",
+      "ZECUSDT"
     ]
   }
 }
