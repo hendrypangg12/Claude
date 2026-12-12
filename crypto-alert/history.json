@@ -8550,18 +8550,19 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-12T17:00:46+00:00",
-    "shortlist_count": 8,
+    "time": "2026-12-12T17:02:29+00:00",
+    "shortlist_count": 9,
     "confirmed_count": 0,
     "symbols": [
-      "POWERUSDT",
       "RIVERUSDT",
+      "POWERUSDT",
       "LITUSDT",
       "XPLUSDT",
-      "EDENUSDT",
       "EVAAUSDT",
       "CTUSDT",
-      "ENAUSDT"
+      "BULLAUSDT",
+      "ENAUSDT",
+      "EDENUSDT"
     ]
   }
 }
