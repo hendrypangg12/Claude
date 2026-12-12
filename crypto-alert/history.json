@@ -8526,14 +8526,14 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-12T03:38:34+00:00",
-    "shortlist_count": 13,
+    "time": "2026-12-12T03:40:33+00:00",
+    "shortlist_count": 14,
     "confirmed_count": 0,
     "symbols": [
       "PREDICTUSDT",
       "EVAAUSDT",
-      "BTWUSDT",
       "RIVERUSDT",
+      "BTWUSDT",
       "AKEUSDT",
       "TRUSTUSDT",
       "XPLUSDT",
@@ -8541,8 +8541,9 @@
       "ENAUSDT",
       "DOSUSDT",
       "PYTHUSDT",
+      "XLMUSDT",
       "CTUSDT",
-      "XLMUSDT"
+      "LTCUSDT"
     ]
   }
 }
