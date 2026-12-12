@@ -8526,7 +8526,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-12T02:44:25+00:00",
+    "time": "2026-12-12T02:46:21+00:00",
     "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
@@ -8537,12 +8537,12 @@
       "TRUSTUSDT",
       "AKEUSDT",
       "XPLUSDT",
-      "BULLAUSDT",
       "ENAUSDT",
+      "BULLAUSDT",
       "LTCUSDT",
       "PORTALUSDT",
-      "XLMUSDT",
-      "DOSUSDT"
+      "DOSUSDT",
+      "XLMUSDT"
     ]
   }
 }
