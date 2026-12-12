@@ -8550,8 +8550,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-12T14:30:38+00:00",
-    "shortlist_count": 8,
+    "time": "2026-12-12T14:32:25+00:00",
+    "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "EVAAUSDT",
@@ -8559,9 +8559,11 @@
       "POWERUSDT",
       "XPLUSDT",
       "LTCUSDT",
-      "ENAUSDT",
       "XLMUSDT",
-      "CTUSDT"
+      "ENAUSDT",
+      "CTUSDT",
+      "ZECUSDT",
+      "AVAXUSDT"
     ]
   }
 }
