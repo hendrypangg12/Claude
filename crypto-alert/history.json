@@ -8526,8 +8526,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-12T00:38:26+00:00",
-    "shortlist_count": 13,
+    "time": "2026-12-12T00:40:44+00:00",
+    "shortlist_count": 15,
     "confirmed_count": 0,
     "symbols": [
       "PREDICTUSDT",
@@ -8541,8 +8541,10 @@
       "BULLAUSDT",
       "DOSUSDT",
       "LTCUSDT",
+      "SPCXONUSDT",
       "GRAMUSDT",
-      "XLMUSDT"
+      "XLMUSDT",
+      "COINDEPOUSDT"
     ]
   }
 }
