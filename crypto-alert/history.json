@@ -8550,16 +8550,18 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-13T10:34:25+00:00",
-    "shortlist_count": 6,
+    "time": "2026-12-13T10:36:24+00:00",
+    "shortlist_count": 8,
     "confirmed_count": 0,
     "symbols": [
       "POWERUSDT",
       "FIGHTUSDT",
-      "BTWUSDT",
       "LITUSDT",
+      "BTWUSDT",
+      "UNIUSDT",
       "PUMPUSDT",
-      "UNIUSDT"
+      "ETHFIUSDT",
+      "LTCUSDT"
     ]
   }
 }
