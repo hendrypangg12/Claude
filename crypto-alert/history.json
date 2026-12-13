@@ -8550,17 +8550,16 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-13T18:20:34+00:00",
-    "shortlist_count": 7,
+    "time": "2026-12-13T18:23:29+00:00",
+    "shortlist_count": 6,
     "confirmed_count": 0,
     "symbols": [
       "FIGHTUSDT",
       "INITUSDT",
       "LITUSDT",
-      "KASUSDT",
       "XPLUSDT",
-      "UNIUSDT",
-      "POWERUSDT"
+      "KASUSDT",
+      "UNIUSDT"
     ]
   }
 }
