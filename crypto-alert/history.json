@@ -8550,20 +8550,19 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-13T13:14:26+00:00",
-    "shortlist_count": 10,
+    "time": "2026-12-13T13:16:35+00:00",
+    "shortlist_count": 9,
     "confirmed_count": 0,
     "symbols": [
       "FIGHTUSDT",
-      "PONSUSDT",
       "POWERUSDT",
+      "PONSUSDT",
       "LITUSDT",
       "BLESSUSDT",
       "PUMPUSDT",
-      "KASUSDT",
       "ETHFIUSDT",
-      "FILUSDT",
-      "XPLUSDT"
+      "KASUSDT",
+      "FILUSDT"
     ]
   }
 }
