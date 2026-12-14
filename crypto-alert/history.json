@@ -134,7 +134,8 @@
     "STRKUSDT": "2026-12-06T15:50:49+00:00",
     "CKBUSDT": "2026-12-06T01:00:41+00:00",
     "TRUSTUSDT": "2026-12-09T06:26:30+00:00",
-    "PREDICTUSDT": "2026-12-11T16:20:37+00:00"
+    "PREDICTUSDT": "2026-12-11T16:20:37+00:00",
+    "INITUSDT": "2026-12-14T13:00:43+00:00"
   },
   "alerts": [
     {
@@ -8547,14 +8548,38 @@
       "time": "2026-12-12T11:50:35+00:00",
       "outcome": "tp1_hit",
       "outcome_time": "2026-12-12T12:26:24+00:00"
+    },
+    {
+      "symbol": "INITUSDT",
+      "pct": 12.75,
+      "price": 0.17451,
+      "quote_volume": 376981.16179,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM-HIGH (historis ~62% win rate dari backtest, n=13)",
+      "vol_ratio": 0.5425528938406516,
+      "retrace_pct": 0.8184143222506376,
+      "wick_ratio": 0.0,
+      "rsi": 70.93059807805113,
+      "divergence": true,
+      "vol_spike": 0.31673030929174517,
+      "btc_pct": -0.05834707743008868,
+      "sl": 0.1777095,
+      "tp1": 0.1683482,
+      "tp2": 0.1636518,
+      "tp3": 0.15605,
+      "funding_rate": 0.005,
+      "orderbook_ratio": 0.37866496219864165,
+      "time": "2026-12-14T13:00:43+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-14T12:58:30+00:00",
-    "shortlist_count": 2,
-    "confirmed_count": 0,
+    "time": "2026-12-14T13:00:43+00:00",
+    "shortlist_count": 3,
+    "confirmed_count": 1,
     "symbols": [
       "TRUMPUSDT",
+      "INITUSDT",
       "FIGHTUSDT"
     ]
   }
