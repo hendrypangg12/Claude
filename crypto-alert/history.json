@@ -135,7 +135,8 @@
     "CKBUSDT": "2026-12-06T01:00:41+00:00",
     "TRUSTUSDT": "2026-12-09T06:26:30+00:00",
     "PREDICTUSDT": "2026-12-11T16:20:37+00:00",
-    "INITUSDT": "2026-12-14T13:00:43+00:00"
+    "INITUSDT": "2026-12-14T13:00:43+00:00",
+    "AIAUSDT": "2026-12-14T16:38:24+00:00"
   },
   "alerts": [
     {
@@ -8572,19 +8573,41 @@
       "time": "2026-12-14T13:00:43+00:00",
       "outcome": "tp1_hit",
       "outcome_time": "2026-12-14T13:26:34+00:00"
+    },
+    {
+      "symbol": "AIAUSDT",
+      "pct": 15.73,
+      "price": 0.04317,
+      "quote_volume": 212280.32624,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM-HIGH (historis ~62% win rate dari backtest, n=13)",
+      "vol_ratio": 0.385204744357356,
+      "retrace_pct": 0.8725602755453464,
+      "wick_ratio": 0.15384615384614836,
+      "rsi": 69.26185322422039,
+      "divergence": false,
+      "vol_spike": 0.1627142994928175,
+      "btc_pct": -0.5430223232145646,
+      "sl": 0.0439855,
+      "tp1": 0.041288559999999995,
+      "tp2": 0.03989144,
+      "tp3": 0.03763,
+      "funding_rate": -0.012,
+      "orderbook_ratio": 0.5905985939262477,
+      "time": "2026-12-14T16:38:24+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-14T16:36:25+00:00",
-    "shortlist_count": 6,
-    "confirmed_count": 0,
+    "time": "2026-12-14T16:38:24+00:00",
+    "shortlist_count": 5,
+    "confirmed_count": 1,
     "symbols": [
       "AIAUSDT",
       "EDENUSDT",
       "FIGHTUSDT",
       "TRUMPUSDT",
-      "XPLUSDT",
-      "TAOUSDT"
+      "XPLUSDT"
     ]
   }
 }
