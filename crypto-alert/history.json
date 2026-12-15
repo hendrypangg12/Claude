@@ -8643,18 +8643,20 @@
       "funding_rate": 0.005,
       "orderbook_ratio": 1.7132828425245963,
       "time": "2026-12-15T12:28:26+00:00",
-      "outcome": null
+      "outcome": "sl_hit",
+      "outcome_time": "2026-12-15T12:34:32+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-15T12:32:26+00:00",
-    "shortlist_count": 4,
+    "time": "2026-12-15T12:34:32+00:00",
+    "shortlist_count": 5,
     "confirmed_count": 0,
     "symbols": [
       "OUSDT",
-      "STRKUSDT",
       "AIAUSDT",
-      "FIGHTUSDT"
+      "STRKUSDT",
+      "FIGHTUSDT",
+      "ENAUSDT"
     ]
   }
 }
