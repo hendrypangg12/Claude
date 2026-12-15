@@ -8648,12 +8648,14 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-15T22:26:31+00:00",
-    "shortlist_count": 2,
+    "time": "2026-12-15T22:28:37+00:00",
+    "shortlist_count": 4,
     "confirmed_count": 0,
     "symbols": [
       "LITUSDT",
-      "CRVUSDT"
+      "CRVUSDT",
+      "TRUMPUSDT",
+      "ETHFIUSDT"
     ]
   }
 }
