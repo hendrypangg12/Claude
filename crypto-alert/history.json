@@ -8648,8 +8648,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-16T08:48:28+00:00",
-    "shortlist_count": 11,
+    "time": "2026-12-16T08:50:36+00:00",
+    "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
       "POWERUSDT",
@@ -8660,9 +8660,10 @@
       "APEUSDT",
       "TAOUSDT",
       "BSBUSDT",
-      "CRVUSDT",
       "CTUSDT",
-      "ETHFIUSDT"
+      "CRVUSDT",
+      "ETHFIUSDT",
+      "RUNEUSDT"
     ]
   }
 }
