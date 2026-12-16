@@ -8648,8 +8648,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-16T07:50:34+00:00",
-    "shortlist_count": 15,
+    "time": "2026-12-16T07:52:34+00:00",
+    "shortlist_count": 16,
     "confirmed_count": 0,
     "symbols": [
       "POWERUSDT",
@@ -8658,15 +8658,16 @@
       "LTCUSDT",
       "HYPEUSDT",
       "ETHFIUSDT",
-      "APEUSDT",
       "BSBUSDT",
+      "APEUSDT",
       "TAOUSDT",
       "ZROUSDT",
       "TIAUSDT",
       "CRVUSDT",
       "RUNEUSDT",
       "FILUSDT",
-      "ASTERUSDT"
+      "ASTERUSDT",
+      "PUMPUSDT"
     ]
   }
 }
