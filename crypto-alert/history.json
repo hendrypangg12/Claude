@@ -8672,17 +8672,19 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-16T15:04:30+00:00",
-    "shortlist_count": 7,
+    "time": "2026-12-16T15:06:29+00:00",
+    "shortlist_count": 9,
     "confirmed_count": 0,
     "symbols": [
       "CLOUSDT",
-      "POWERUSDT",
-      "GRVTUSDT",
       "TRUMPUSDT",
+      "GRVTUSDT",
       "LITUSDT",
+      "POWERUSDT",
+      "APEUSDT",
       "ACNUSDT",
-      "APEUSDT"
+      "WIFUSDT",
+      "ETHFIUSDT"
     ]
   }
 }
