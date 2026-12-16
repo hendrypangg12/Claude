@@ -8648,8 +8648,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-16T04:06:40+00:00",
-    "shortlist_count": 11,
+    "time": "2026-12-16T04:08:58+00:00",
+    "shortlist_count": 15,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
@@ -8657,12 +8657,16 @@
       "LITUSDT",
       "CRVUSDT",
       "ETHFIUSDT",
-      "TAOUSDT",
       "LTCUSDT",
       "APEUSDT",
+      "TAOUSDT",
       "TIAUSDT",
       "HYPEUSDT",
-      "PUMPUSDT"
+      "EVAAUSDT",
+      "PUMPUSDT",
+      "ASTERUSDT",
+      "ADAUSDT",
+      "FILUSDT"
     ]
   }
 }
