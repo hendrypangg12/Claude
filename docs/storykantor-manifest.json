@@ -2,6 +2,17 @@
   "brand": "storykantor",
   "posts": [
     {
+      "id": "2026-12-17_04-23-02",
+      "date": "2026-12-17",
+      "time": "04:23",
+      "label": "STORY KANTOR",
+      "title": "Yang penting bukan seberapa lama di kantor, tapi seberapa dihargai.",
+      "tanggal_berita": "",
+      "sumber": "",
+      "slides": 1,
+      "reel": true
+    },
+    {
       "id": "2026-12-16_23-18-16",
       "date": "2026-12-16",
       "time": "23:18",
@@ -143,17 +154,6 @@
       "sumber": "",
       "slides": 1,
       "reel": true
-    },
-    {
-      "id": "2026-12-13_22-00-04",
-      "date": "2026-12-13",
-      "time": "22:00",
-      "label": "STORY KANTOR",
-      "title": "Dikasih tanggung jawab lebih tanpa gelar lebih, katanya 'buat portofolio'.",
-      "tanggal_berita": "",
-      "sumber": "",
-      "slides": 1,
-      "reel": false
     }
   ]
 }
