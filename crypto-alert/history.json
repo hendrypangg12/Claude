@@ -8672,8 +8672,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-17T05:32:33+00:00",
-    "shortlist_count": 11,
+    "time": "2026-12-17T05:34:35+00:00",
+    "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
       "NOTUSDT",
@@ -8682,11 +8682,12 @@
       "ENAUSDT",
       "PUMPUSDT",
       "ZROUSDT",
-      "FILUSDT",
       "GRAMUSDT",
+      "FILUSDT",
       "LINKUSDT",
       "WIFUSDT",
-      "ZECUSDT"
+      "ZECUSDT",
+      "ETHFIUSDT"
     ]
   }
 }
