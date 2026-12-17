@@ -8672,7 +8672,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-17T06:12:28+00:00",
+    "time": "2026-12-17T06:14:23+00:00",
     "shortlist_count": 14,
     "confirmed_count": 0,
     "symbols": [
@@ -8685,11 +8685,11 @@
       "GRAMUSDT",
       "FILUSDT",
       "LINKUSDT",
-      "ZECUSDT",
       "WIFUSDT",
-      "AVAXUSDT",
+      "ZECUSDT",
       "WLDUSDT",
-      "CRVUSDT"
+      "CRVUSDT",
+      "AVAXUSDT"
     ]
   }
 }
