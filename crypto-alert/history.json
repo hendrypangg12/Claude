@@ -8692,11 +8692,12 @@
       "funding_rate": 0.01,
       "orderbook_ratio": 0.1736305118005463,
       "time": "2026-12-17T17:10:36+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-17T18:06:35+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-17T18:04:26+00:00",
+    "time": "2026-12-17T18:06:35+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
@@ -8707,29 +8708,29 @@
       "FILUSDT",
       "FETUSDT",
       "LITUSDT",
-      "WLDUSDT",
       "TIAUSDT",
       "PUMPUSDT",
-      "PENDLEUSDT",
+      "WLDUSDT",
       "ETHUSDT",
+      "PENDLEUSDT",
       "LINKUSDT",
-      "POWERUSDT",
       "WIFUSDT",
       "XPLUSDT",
       "CRVUSDT",
-      "KAITOUSDT",
+      "POWERUSDT",
       "UNIUSDT",
-      "DOTUSDT",
+      "KAITOUSDT",
       "ZECUSDT",
       "STRKUSDT",
-      "SUIUSDT",
       "TAOUSDT",
-      "DOGEUSDT",
       "WUSDT",
+      "SUIUSDT",
+      "DOGEUSDT",
+      "DOTUSDT",
       "PYTHUSDT",
       "ZROUSDT",
       "ADAUSDT",
-      "GALAUSDT"
+      "EVAAUSDT"
     ]
   }
 }
