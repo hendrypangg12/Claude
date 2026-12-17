@@ -8672,8 +8672,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-17T01:32:48+00:00",
-    "shortlist_count": 10,
+    "time": "2026-12-17T01:34:39+00:00",
+    "shortlist_count": 11,
     "confirmed_count": 0,
     "symbols": [
       "CLOUSDT",
@@ -8683,9 +8683,10 @@
       "POWERUSDT",
       "ENAUSDT",
       "HYPEUSDT",
-      "TAOUSDT",
       "ZECUSDT",
-      "PUMPUSDT"
+      "PUMPUSDT",
+      "TAOUSDT",
+      "GRAMUSDT"
     ]
   }
 }
