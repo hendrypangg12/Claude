@@ -8672,24 +8672,23 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-17T01:02:38+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-17T01:04:28+00:00",
+    "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
       "CLOUSDT",
       "GRVTUSDT",
       "LITUSDT",
       "ZROUSDT",
-      "HYPEUSDT",
-      "ZECUSDT",
       "ENAUSDT",
-      "GRAMUSDT",
-      "PUMPUSDT",
+      "ZECUSDT",
+      "HYPEUSDT",
       "TAOUSDT",
-      "AVAXUSDT",
-      "FILUSDT",
+      "PUMPUSDT",
+      "GRAMUSDT",
       "WIFUSDT",
-      "WLDUSDT"
+      "FILUSDT",
+      "AVAXUSDT"
     ]
   }
 }
