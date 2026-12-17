@@ -136,7 +136,8 @@
     "TRUSTUSDT": "2026-12-09T06:26:30+00:00",
     "PREDICTUSDT": "2026-12-11T16:20:37+00:00",
     "INITUSDT": "2026-12-14T13:00:43+00:00",
-    "AIAUSDT": "2026-12-15T12:28:26+00:00"
+    "AIAUSDT": "2026-12-15T12:28:26+00:00",
+    "FILUSDT": "2026-12-17T17:10:36+00:00"
   },
   "alerts": [
     {
@@ -8669,12 +8670,35 @@
       "time": "2026-12-16T10:00:48+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-16T10:08:26+00:00"
+    },
+    {
+      "symbol": "FILUSDT",
+      "pct": 9.74,
+      "price": 0.4719,
+      "quote_volume": 1958473.3658,
+      "risk": "🟡 MEDIUM RISK",
+      "confidence": "MEDIUM (historis ~55% win rate dari backtest, n=51)",
+      "vol_ratio": 0.4415473920105227,
+      "retrace_pct": 0.9861519093579599,
+      "wick_ratio": 0.7400000000000067,
+      "rsi": 74.85352038647389,
+      "divergence": false,
+      "vol_spike": 0.3396872114437176,
+      "btc_pct": 1.0457514336190785,
+      "sl": 0.481366,
+      "tp1": 0.4604414,
+      "tp2": 0.45045860000000004,
+      "tp3": 0.4343,
+      "funding_rate": 0.01,
+      "orderbook_ratio": 0.1736305118005463,
+      "time": "2026-12-17T17:10:36+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-17T17:08:32+00:00",
+    "time": "2026-12-17T17:10:36+00:00",
     "shortlist_count": 30,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "symbols": [
       "NOTUSDT",
       "CCUSDT",
@@ -8683,29 +8707,29 @@
       "LITUSDT",
       "FETUSDT",
       "WLDUSDT",
-      "ETHUSDT",
       "PENDLEUSDT",
+      "ETHUSDT",
       "LINKUSDT",
+      "WIFUSDT",
       "ZROUSDT",
       "CRVUSDT",
-      "WIFUSDT",
       "DOTUSDT",
       "UNIUSDT",
+      "PUMPUSDT",
       "KAITOUSDT",
       "EVAAUSDT",
       "SUIUSDT",
-      "PUMPUSDT",
-      "WUSDT",
-      "PYTHUSDT",
       "TIAUSDT",
-      "DOGEUSDT",
+      "PYTHUSDT",
       "ADAUSDT",
-      "ZECUSDT",
+      "WUSDT",
+      "DOGEUSDT",
       "XPLUSDT",
-      "GALAUSDT",
       "POWERUSDT",
+      "ZECUSDT",
+      "GALAUSDT",
       "AVAXUSDT",
-      "TAOUSDT"
+      "GRAMUSDT"
     ]
   }
 }
