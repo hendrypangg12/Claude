@@ -8672,8 +8672,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-17T06:24:30+00:00",
-    "shortlist_count": 17,
+    "time": "2026-12-17T06:26:30+00:00",
+    "shortlist_count": 19,
     "confirmed_count": 0,
     "symbols": [
       "CLOUSDT",
@@ -8684,15 +8684,17 @@
       "GRAMUSDT",
       "ZROUSDT",
       "FILUSDT",
-      "LINKUSDT",
       "ZECUSDT",
+      "LINKUSDT",
       "AVAXUSDT",
-      "GRVTUSDT",
       "WLDUSDT",
-      "TAOUSDT",
-      "ETHFIUSDT",
       "CRVUSDT",
-      "WIFUSDT"
+      "TAOUSDT",
+      "WIFUSDT",
+      "ETHFIUSDT",
+      "UNIUSDT",
+      "AEROUSDT",
+      "GRVTUSDT"
     ]
   }
 }
