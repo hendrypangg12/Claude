@@ -8697,8 +8697,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-18T02:44:55+00:00",
-    "shortlist_count": 22,
+    "time": "2026-12-18T02:46:33+00:00",
+    "shortlist_count": 23,
     "confirmed_count": 0,
     "symbols": [
       "CCUSDT",
@@ -8715,14 +8715,15 @@
       "PENDLEUSDT",
       "KAITOUSDT",
       "DOTUSDT",
-      "EVAAUSDT",
       "HBARUSDT",
-      "CRVUSDT",
+      "EVAAUSDT",
       "ADAUSDT",
-      "APEUSDT",
+      "CRVUSDT",
       "LINKUSDT",
+      "APEUSDT",
       "SUIUSDT",
-      "AEROUSDT"
+      "AEROUSDT",
+      "GALAUSDT"
     ]
   }
 }
