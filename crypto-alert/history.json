@@ -8697,8 +8697,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-18T09:24:34+00:00",
-    "shortlist_count": 10,
+    "time": "2026-12-18T09:26:31+00:00",
+    "shortlist_count": 11,
     "confirmed_count": 0,
     "symbols": [
       "CCUSDT",
@@ -8707,10 +8707,11 @@
       "RIVERUSDT",
       "WLDUSDT",
       "AEROUSDT",
-      "EVAAUSDT",
       "FETUSDT",
       "GRVTUSDT",
-      "APEUSDT"
+      "EVAAUSDT",
+      "APEUSDT",
+      "ENAUSDT"
     ]
   }
 }
