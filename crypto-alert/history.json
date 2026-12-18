@@ -8716,19 +8716,20 @@
       "funding_rate": -0.004,
       "orderbook_ratio": 0.649069957483614,
       "time": "2026-12-18T16:22:34+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-18T16:28:57+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-18T16:26:58+00:00",
+    "time": "2026-12-18T16:28:57+00:00",
     "shortlist_count": 8,
     "confirmed_count": 0,
     "symbols": [
       "EDENUSDT",
       "BLESSUSDT",
       "RIVERUSDT",
-      "AKEUSDT",
       "AEROUSDT",
+      "AKEUSDT",
       "FIGHTUSDT",
       "GRVTUSDT",
       "IOUSDT"
