@@ -8697,15 +8697,15 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-18T05:14:28+00:00",
-    "shortlist_count": 18,
+    "time": "2026-12-18T05:16:30+00:00",
+    "shortlist_count": 17,
     "confirmed_count": 0,
     "symbols": [
       "BLESSUSDT",
       "CCUSDT",
       "AKEUSDT",
-      "RIVERUSDT",
       "WLDUSDT",
+      "RIVERUSDT",
       "STRKUSDT",
       "EVAAUSDT",
       "FETUSDT",
@@ -8713,12 +8713,11 @@
       "GRVTUSDT",
       "FILUSDT",
       "AEROUSDT",
-      "WIFUSDT",
       "KAITOUSDT",
+      "WIFUSDT",
       "DOTUSDT",
       "APEUSDT",
-      "HBARUSDT",
-      "SUIUSDT"
+      "HBARUSDT"
     ]
   }
 }
