@@ -8697,7 +8697,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-18T09:54:31+00:00",
+    "time": "2026-12-18T09:56:31+00:00",
     "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
@@ -8709,11 +8709,11 @@
       "EDENUSDT",
       "GRVTUSDT",
       "FETUSDT",
-      "AEROUSDT",
       "STRKUSDT",
-      "FIGHTUSDT",
+      "AEROUSDT",
       "EVAAUSDT",
-      "APEUSDT"
+      "APEUSDT",
+      "FIGHTUSDT"
     ]
   }
 }
