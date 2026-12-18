@@ -8697,7 +8697,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-18T01:46:47+00:00",
+    "time": "2026-12-18T01:48:33+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
@@ -8726,11 +8726,11 @@
       "CRVUSDT",
       "XPLUSDT",
       "GALAUSDT",
-      "WUSDT",
       "XLMUSDT",
-      "TAOUSDT",
+      "WUSDT",
       "ETHUSDT",
-      "XRPUSDT"
+      "XRPUSDT",
+      "TAOUSDT"
     ]
   }
 }
