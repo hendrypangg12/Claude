@@ -8697,8 +8697,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-18T08:00:53+00:00",
-    "shortlist_count": 16,
+    "time": "2026-12-18T08:02:28+00:00",
+    "shortlist_count": 17,
     "confirmed_count": 0,
     "symbols": [
       "BLESSUSDT",
@@ -8711,12 +8711,13 @@
       "ENAUSDT",
       "AEROUSDT",
       "WIFUSDT",
-      "FETUSDT",
       "APEUSDT",
+      "FETUSDT",
       "FILUSDT",
-      "KAITOUSDT",
       "TIAUSDT",
-      "DOTUSDT"
+      "KAITOUSDT",
+      "DOTUSDT",
+      "ETHFIUSDT"
     ]
   }
 }
