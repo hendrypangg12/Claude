@@ -8721,16 +8721,17 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-18T21:14:37+00:00",
-    "shortlist_count": 6,
+    "time": "2026-12-18T21:16:32+00:00",
+    "shortlist_count": 7,
     "confirmed_count": 0,
     "symbols": [
       "EDENUSDT",
       "SIRENUSDT",
-      "RIVERUSDT",
       "GRVTUSDT",
+      "RIVERUSDT",
       "PUMPUSDT",
-      "STRKUSDT"
+      "STRKUSDT",
+      "EVAAUSDT"
     ]
   }
 }
