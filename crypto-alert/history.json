@@ -8745,7 +8745,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-19T13:18:49+00:00",
+    "time": "2026-12-19T13:20:37+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
@@ -8764,9 +8764,9 @@
       "ENAUSDT",
       "ETHUSDT",
       "RIVERUSDT",
-      "WIFUSDT",
       "PUMPUSDT",
       "EDENUSDT",
+      "WIFUSDT",
       "BTCUSDT",
       "LTCUSDT",
       "INJUSDT",
@@ -8774,11 +8774,11 @@
       "NEARUSDT",
       "LINKUSDT",
       "CTUSDT",
-      "BCHUSDT",
-      "ATOMUSDT",
       "TRUMPUSDT",
-      "XPLUSDT",
-      "XRPUSDT"
+      "ATOMUSDT",
+      "BCHUSDT",
+      "IOUSDT",
+      "XPLUSDT"
     ]
   }
 }
