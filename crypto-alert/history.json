@@ -8721,26 +8721,23 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-19T00:24:31+00:00",
-    "shortlist_count": 16,
+    "time": "2026-12-19T00:26:29+00:00",
+    "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
       "EDENUSDT",
       "RIVERUSDT",
-      "STRKUSDT",
       "UNIUSDT",
+      "STRKUSDT",
       "PUMPUSDT",
       "FILUSDT",
-      "AEROUSDT",
       "HYPEUSDT",
-      "GRVTUSDT",
+      "AEROUSDT",
       "ETHUSDT",
-      "SUIUSDT",
       "LITUSDT",
-      "LINKUSDT",
-      "WLDUSDT",
-      "NEARUSDT",
-      "DOGEUSDT"
+      "GRVTUSDT",
+      "SUIUSDT",
+      "LINKUSDT"
     ]
   }
 }
