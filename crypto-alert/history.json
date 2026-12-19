@@ -8745,18 +8745,18 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-19T07:30:40+00:00",
+    "time": "2026-12-19T07:32:28+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
       "EDENUSDT",
       "WLDUSDT",
       "EVAAUSDT",
+      "RIVERUSDT",
       "ZROUSDT",
       "UNIUSDT",
-      "TAOUSDT",
       "STRKUSDT",
-      "RIVERUSDT",
+      "TAOUSDT",
       "PUMPUSDT",
       "ETHUSDT",
       "FILUSDT",
@@ -8773,12 +8773,12 @@
       "ENAUSDT",
       "ZECUSDT",
       "INJUSDT",
-      "BCHUSDT",
       "XPLUSDT",
+      "BCHUSDT",
       "BNBUSDT",
       "BTCUSDT",
-      "CRVUSDT",
-      "LINKUSDT"
+      "LINKUSDT",
+      "CAKEUSDT"
     ]
   }
 }
