@@ -8721,8 +8721,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-19T01:24:30+00:00",
-    "shortlist_count": 19,
+    "time": "2026-12-19T01:26:48+00:00",
+    "shortlist_count": 18,
     "confirmed_count": 0,
     "symbols": [
       "EDENUSDT",
@@ -8735,15 +8735,14 @@
       "FILUSDT",
       "DOGEUSDT",
       "NEARUSDT",
-      "ZROUSDT",
-      "SUIUSDT",
-      "WLDUSDT",
-      "TAOUSDT",
-      "LINKUSDT",
       "LITUSDT",
-      "SOLUSDT",
+      "ZROUSDT",
+      "WLDUSDT",
+      "SUIUSDT",
       "HYPEUSDT",
-      "ETHFIUSDT"
+      "SOLUSDT",
+      "LINKUSDT",
+      "TAOUSDT"
     ]
   }
 }
