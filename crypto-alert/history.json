@@ -8721,7 +8721,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-19T05:50:42+00:00",
+    "time": "2026-12-19T05:52:29+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
@@ -8742,19 +8742,19 @@
       "ZROUSDT",
       "WIFUSDT",
       "ADAUSDT",
-      "STRKUSDT",
       "ZECUSDT",
       "LINKUSDT",
-      "INJUSDT",
-      "ATOMUSDT",
       "PYTHUSDT",
+      "ATOMUSDT",
+      "STRKUSDT",
+      "INJUSDT",
       "LTCUSDT",
-      "XPLUSDT",
       "CRVUSDT",
+      "XPLUSDT",
       "BTCUSDT",
-      "BCHUSDT",
       "BNBUSDT",
-      "ETHFIUSDT"
+      "TIAUSDT",
+      "BCHUSDT"
     ]
   }
 }
