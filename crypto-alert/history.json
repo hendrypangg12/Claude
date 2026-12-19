@@ -8745,7 +8745,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-19T23:54:30+00:00",
+    "time": "2026-12-19T23:56:31+00:00",
     "shortlist_count": 17,
     "confirmed_count": 0,
     "symbols": [
@@ -8756,16 +8756,16 @@
       "PYTHUSDT",
       "ZROUSDT",
       "PENDLEUSDT",
-      "INITUSDT",
       "PUMPUSDT",
       "INJUSDT",
+      "INITUSDT",
       "LTCUSDT",
       "XPLUSDT",
       "DOGEUSDT",
       "SOLUSDT",
+      "FETUSDT",
       "UNIUSDT",
-      "CTUSDT",
-      "FETUSDT"
+      "CTUSDT"
     ]
   }
 }
