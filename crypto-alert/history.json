@@ -8745,7 +8745,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-19T10:18:53+00:00",
+    "time": "2026-12-19T10:20:38+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
@@ -8762,23 +8762,23 @@
       "ETHUSDT",
       "LDOUSDT",
       "DOGEUSDT",
+      "PUMPUSDT",
       "SOLUSDT",
       "PYTHUSDT",
-      "PUMPUSDT",
-      "LTCUSDT",
-      "NEARUSDT",
       "ATOMUSDT",
+      "NEARUSDT",
+      "LTCUSDT",
       "WIFUSDT",
+      "RIVERUSDT",
       "ENAUSDT",
       "ADAUSDT",
       "EVAAUSDT",
-      "CTUSDT",
       "INJUSDT",
-      "RIVERUSDT",
+      "CTUSDT",
       "LINKUSDT",
-      "BCHUSDT",
-      "CRVUSDT",
-      "ZECUSDT"
+      "ZECUSDT",
+      "XPLUSDT",
+      "BCHUSDT"
     ]
   }
 }
