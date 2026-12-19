@@ -8721,26 +8721,31 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-19T00:32:33+00:00",
-    "shortlist_count": 16,
+    "time": "2026-12-19T00:35:05+00:00",
+    "shortlist_count": 21,
     "confirmed_count": 0,
     "symbols": [
       "EDENUSDT",
       "RIVERUSDT",
-      "UNIUSDT",
       "STRKUSDT",
+      "UNIUSDT",
       "PUMPUSDT",
-      "AEROUSDT",
-      "HYPEUSDT",
-      "FILUSDT",
-      "LITUSDT",
       "ETHUSDT",
-      "WLDUSDT",
+      "AEROUSDT",
+      "FILUSDT",
+      "HYPEUSDT",
       "LINKUSDT",
       "SUIUSDT",
-      "GRVTUSDT",
       "DOGEUSDT",
-      "NEARUSDT"
+      "NEARUSDT",
+      "SOLUSDT",
+      "LITUSDT",
+      "WLDUSDT",
+      "GRVTUSDT",
+      "ZROUSDT",
+      "ETHFIUSDT",
+      "ZECUSDT",
+      "TAOUSDT"
     ]
   }
 }
