@@ -8745,20 +8745,21 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-19T18:32:28+00:00",
-    "shortlist_count": 11,
+    "time": "2026-12-19T18:34:51+00:00",
+    "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
       "WLDUSDT",
-      "INITUSDT",
       "AEROUSDT",
-      "TAOUSDT",
       "ENAUSDT",
+      "TAOUSDT",
+      "INITUSDT",
       "ZROUSDT",
       "UNIUSDT",
-      "PENDLEUSDT",
       "PUMPUSDT",
+      "PENDLEUSDT",
       "FILUSDT",
+      "PYTHUSDT",
       "LTCUSDT"
     ]
   }
