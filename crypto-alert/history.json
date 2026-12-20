@@ -8745,13 +8745,15 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-20T06:24:43+00:00",
-    "shortlist_count": 3,
+    "time": "2026-12-20T06:26:28+00:00",
+    "shortlist_count": 5,
     "confirmed_count": 0,
     "symbols": [
       "AEROUSDT",
       "STRKUSDT",
-      "FIGHTUSDT"
+      "FIGHTUSDT",
+      "ENAUSDT",
+      "RIVERUSDT"
     ]
   }
 }
