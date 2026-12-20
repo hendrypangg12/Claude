@@ -8745,7 +8745,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-20T00:48:27+00:00",
+    "time": "2026-12-20T00:50:39+00:00",
     "shortlist_count": 14,
     "confirmed_count": 0,
     "symbols": [
@@ -8756,13 +8756,13 @@
       "TAOUSDT",
       "PUMPUSDT",
       "GALAUSDT",
-      "RIVERUSDT",
-      "XPLUSDT",
       "ZROUSDT",
-      "FETUSDT",
-      "INJUSDT",
+      "XPLUSDT",
+      "RIVERUSDT",
       "PENDLEUSDT",
-      "CTUSDT"
+      "CTUSDT",
+      "INJUSDT",
+      "FETUSDT"
     ]
   }
 }
