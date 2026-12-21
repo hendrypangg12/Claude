@@ -8794,9 +8794,11 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-21T14:00:53+00:00",
-    "shortlist_count": 0,
+    "time": "2026-12-21T14:02:33+00:00",
+    "shortlist_count": 1,
     "confirmed_count": 0,
-    "symbols": []
+    "symbols": [
+      "BSBUSDT"
+    ]
   }
 }
