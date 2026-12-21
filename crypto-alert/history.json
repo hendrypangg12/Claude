@@ -137,7 +137,8 @@
     "PREDICTUSDT": "2026-12-11T16:20:37+00:00",
     "INITUSDT": "2026-12-14T13:00:43+00:00",
     "AIAUSDT": "2026-12-15T12:28:26+00:00",
-    "FILUSDT": "2026-12-17T17:10:36+00:00"
+    "FILUSDT": "2026-12-17T17:10:36+00:00",
+    "JELLYJELLYUSDT": "2026-12-21T04:18:35+00:00"
   },
   "alerts": [
     {
@@ -8742,16 +8743,40 @@
       "time": "2026-12-19T06:28:45+00:00",
       "outcome": "sl_hit",
       "outcome_time": "2026-12-19T07:00:43+00:00"
+    },
+    {
+      "symbol": "JELLYJELLYUSDT",
+      "pct": 8.08,
+      "price": 0.028356,
+      "quote_volume": 211172.886985,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM (historis ~55% win rate dari backtest, n=51)",
+      "vol_ratio": 0.5668291995065247,
+      "retrace_pct": 0.8115293129984593,
+      "wick_ratio": 0.0,
+      "rsi": 77.97387334387378,
+      "divergence": false,
+      "vol_spike": 0.08897277241744381,
+      "btc_pct": -0.13955074315158797,
+      "sl": 0.028873879999999998,
+      "tp1": 0.027771666,
+      "tp2": 0.027267333999999997,
+      "tp3": 0.026451,
+      "funding_rate": -0.232,
+      "orderbook_ratio": 0.8454288249551365,
+      "time": "2026-12-21T04:18:35+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-21T04:16:33+00:00",
-    "shortlist_count": 3,
-    "confirmed_count": 0,
+    "time": "2026-12-21T04:18:35+00:00",
+    "shortlist_count": 4,
+    "confirmed_count": 1,
     "symbols": [
       "SKYAIUSDT",
       "STRKUSDT",
-      "INITUSDT"
+      "INITUSDT",
+      "JELLYJELLYUSDT"
     ]
   }
 }
