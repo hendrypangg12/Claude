@@ -8794,12 +8794,14 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-22T12:00:52+00:00",
-    "shortlist_count": 2,
+    "time": "2026-12-22T12:02:31+00:00",
+    "shortlist_count": 4,
     "confirmed_count": 0,
     "symbols": [
       "SKYAIUSDT",
-      "WLDUSDT"
+      "WLDUSDT",
+      "BSBUSDT",
+      "PENDLEUSDT"
     ]
   }
 }
