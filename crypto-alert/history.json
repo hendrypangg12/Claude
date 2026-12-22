@@ -8794,8 +8794,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-22T21:54:24+00:00",
-    "shortlist_count": 28,
+    "time": "2026-12-22T21:56:31+00:00",
+    "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
       "SKYAIUSDT",
@@ -8807,25 +8807,27 @@
       "BTCUSDT",
       "PENDLEUSDT",
       "WLDUSDT",
+      "CRVUSDT",
       "KASUSDT",
       "SOLUSDT",
-      "CRVUSDT",
-      "ATOMUSDT",
-      "WUSDT",
       "BCHUSDT",
+      "ATOMUSDT",
       "FETUSDT",
-      "XPLUSDT",
-      "HYPEUSDT",
-      "INJUSDT",
+      "WUSDT",
       "DOSUSDT",
+      "INJUSDT",
+      "XPLUSDT",
       "BNBUSDT",
+      "HYPEUSDT",
       "ETHUSDT",
       "TIAUSDT",
-      "CAKEUSDT",
-      "ADAUSDT",
-      "XRPUSDT",
       "XLMUSDT",
-      "UNIUSDT"
+      "ADAUSDT",
+      "UNIUSDT",
+      "CAKEUSDT",
+      "XRPUSDT",
+      "LINKUSDT",
+      "ZROUSDT"
     ]
   }
 }
