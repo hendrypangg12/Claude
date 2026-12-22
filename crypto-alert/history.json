@@ -8794,7 +8794,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-22T21:02:33+00:00",
+    "time": "2026-12-22T21:04:36+00:00",
     "shortlist_count": 17,
     "confirmed_count": 0,
     "symbols": [
@@ -8806,15 +8806,15 @@
       "DOGEUSDT",
       "DOSUSDT",
       "PENDLEUSDT",
+      "KASUSDT",
       "WLDUSDT",
-      "CRVUSDT",
-      "BCHUSDT",
       "BTCUSDT",
+      "BCHUSDT",
+      "CRVUSDT",
       "HYPEUSDT",
       "INJUSDT",
       "SOLUSDT",
-      "FETUSDT",
-      "ATOMUSDT"
+      "FETUSDT"
     ]
   }
 }
