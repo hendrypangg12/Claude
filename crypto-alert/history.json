@@ -8794,15 +8794,17 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-22T20:24:35+00:00",
-    "shortlist_count": 5,
+    "time": "2026-12-22T20:26:30+00:00",
+    "shortlist_count": 7,
     "confirmed_count": 0,
     "symbols": [
       "SKYAIUSDT",
       "POWERUSDT",
-      "ALGOUSDT",
       "ZECUSDT",
-      "DOSUSDT"
+      "ALGOUSDT",
+      "PENDLEUSDT",
+      "DOSUSDT",
+      "WUSDT"
     ]
   }
 }
