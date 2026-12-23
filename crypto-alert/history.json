@@ -8818,34 +8818,35 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-23T19:04:41+00:00",
-    "shortlist_count": 24,
+    "time": "2026-12-23T19:06:38+00:00",
+    "shortlist_count": 25,
     "confirmed_count": 0,
     "symbols": [
       "ZECUSDT",
       "BSBUSDT",
-      "STRKUSDT",
       "RIVERUSDT",
+      "STRKUSDT",
       "ENAUSDT",
       "KAITOUSDT",
       "XPLUSDT",
       "WLDUSDT",
+      "PUMPUSDT",
       "LITUSDT",
       "NEARUSDT",
-      "PUMPUSDT",
       "ARBUSDT",
+      "GALAUSDT",
       "KASUSDT",
       "HYPEUSDT",
-      "GALAUSDT",
       "TRUMPUSDT",
       "TIAUSDT",
       "ONDOUSDT",
       "UNIUSDT",
       "ATOMUSDT",
       "CTUSDT",
-      "PYTHUSDT",
       "SUIUSDT",
-      "XRPUSDT"
+      "XRPUSDT",
+      "PYTHUSDT",
+      "BTCUSDT"
     ]
   }
 }
