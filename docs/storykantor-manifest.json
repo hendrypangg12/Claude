@@ -2,6 +2,17 @@
   "brand": "storykantor",
   "posts": [
     {
+      "id": "2026-12-24_02-16-10",
+      "date": "2026-12-24",
+      "time": "02:16",
+      "label": "STORY KANTOR",
+      "title": "Yang paling sibuk belum tentu paling kerja, kadang cuma paling jago keliatan sibuk.",
+      "tanggal_berita": "",
+      "sumber": "",
+      "slides": 1,
+      "reel": true
+    },
+    {
       "id": "2026-12-23_19-40-34",
       "date": "2026-12-23",
       "time": "19:40",
@@ -143,17 +154,6 @@
       "sumber": "",
       "slides": 1,
       "reel": true
-    },
-    {
-      "id": "2026-12-20_14-04-12",
-      "date": "2026-12-20",
-      "time": "14:04",
-      "label": "STORY KANTOR",
-      "title": "Diskusi kerja 30 menit, keputusannya diambil 5 menit terakhir sama satu orang.",
-      "tanggal_berita": "",
-      "sumber": "",
-      "slides": 1,
-      "reel": false
     }
   ]
 }
