@@ -8794,24 +8794,21 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-23T06:14:55+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-23T06:16:50+00:00",
+    "shortlist_count": 11,
     "confirmed_count": 0,
     "symbols": [
       "SKYAIUSDT",
       "ZECUSDT",
-      "KAITOUSDT",
       "ALGOUSDT",
-      "ATOMUSDT",
+      "KAITOUSDT",
       "STRKUSDT",
+      "ATOMUSDT",
       "TRUMPUSDT",
-      "POWERUSDT",
-      "DOGEUSDT",
       "BTCUSDT",
       "BSBUSDT",
-      "XPLUSDT",
-      "WUSDT",
-      "ETHUSDT"
+      "DOGEUSDT",
+      "POWERUSDT"
     ]
   }
 }
