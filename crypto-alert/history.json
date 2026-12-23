@@ -8818,19 +8818,20 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-23T20:46:30+00:00",
-    "shortlist_count": 9,
+    "time": "2026-12-23T20:48:32+00:00",
+    "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "RIVERUSDT",
       "BSBUSDT",
       "KASUSDT",
+      "XPLUSDT",
       "STRKUSDT",
-      "PUMPUSDT",
       "ENAUSDT",
-      "WLDUSDT",
       "KAITOUSDT",
-      "XPLUSDT"
+      "PUMPUSDT",
+      "WLDUSDT",
+      "ONDOUSDT"
     ]
   }
 }
