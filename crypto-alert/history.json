@@ -8794,7 +8794,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-23T12:22:34+00:00",
+    "time": "2026-12-23T12:24:52+00:00",
     "shortlist_count": 12,
     "confirmed_count": 0,
     "symbols": [
@@ -8805,11 +8805,11 @@
       "ATOMUSDT",
       "TRUMPUSDT",
       "KASUSDT",
-      "BSBUSDT",
       "XPLUSDT",
-      "ALGOUSDT",
       "BTCUSDT",
-      "DOGEUSDT"
+      "ALGOUSDT",
+      "DOGEUSDT",
+      "BSBUSDT"
     ]
   }
 }
