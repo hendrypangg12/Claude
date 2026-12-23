@@ -8794,20 +8794,20 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-23T11:14:35+00:00",
+    "time": "2026-12-23T11:16:41+00:00",
     "shortlist_count": 10,
     "confirmed_count": 0,
     "symbols": [
       "ZECUSDT",
       "STRKUSDT",
-      "SKYAIUSDT",
       "BSBUSDT",
-      "ATOMUSDT",
       "TRUMPUSDT",
       "KAITOUSDT",
-      "XPLUSDT",
+      "ATOMUSDT",
+      "SKYAIUSDT",
       "ALGOUSDT",
-      "KASUSDT"
+      "KASUSDT",
+      "XPLUSDT"
     ]
   }
 }
