@@ -8818,8 +8818,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-23T17:04:28+00:00",
-    "shortlist_count": 15,
+    "time": "2026-12-23T17:06:49+00:00",
+    "shortlist_count": 16,
     "confirmed_count": 0,
     "symbols": [
       "BSBUSDT",
@@ -8830,13 +8830,14 @@
       "WLDUSDT",
       "KASUSDT",
       "XPLUSDT",
-      "ONDOUSDT",
       "GALAUSDT",
+      "ONDOUSDT",
       "ATOMUSDT",
       "ENAUSDT",
       "TRUMPUSDT",
       "NEARUSDT",
-      "FILUSDT"
+      "FILUSDT",
+      "TIAUSDT"
     ]
   }
 }
