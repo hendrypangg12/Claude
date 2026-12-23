@@ -8813,12 +8813,13 @@
       "funding_rate": 0.006,
       "orderbook_ratio": 1.72568116986298,
       "time": "2026-12-23T14:08:31+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-23T14:18:28+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-23T14:16:33+00:00",
-    "shortlist_count": 10,
+    "time": "2026-12-23T14:18:28+00:00",
+    "shortlist_count": 11,
     "confirmed_count": 0,
     "symbols": [
       "RIVERUSDT",
@@ -8826,11 +8827,12 @@
       "STRKUSDT",
       "BSBUSDT",
       "SKYAIUSDT",
+      "TRUMPUSDT",
       "ATOMUSDT",
       "KASUSDT",
-      "TRUMPUSDT",
       "KAITOUSDT",
-      "XPLUSDT"
+      "XPLUSDT",
+      "ALGOUSDT"
     ]
   }
 }
