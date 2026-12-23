@@ -8818,20 +8818,21 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-23T15:10:39+00:00",
-    "shortlist_count": 10,
+    "time": "2026-12-23T15:12:43+00:00",
+    "shortlist_count": 11,
     "confirmed_count": 0,
     "symbols": [
       "RIVERUSDT",
       "ZECUSDT",
-      "BSBUSDT",
       "STRKUSDT",
-      "KAITOUSDT",
+      "BSBUSDT",
       "XPLUSDT",
+      "KAITOUSDT",
       "ATOMUSDT",
       "KASUSDT",
       "TRUMPUSDT",
-      "ALGOUSDT"
+      "ALGOUSDT",
+      "ASTERUSDT"
     ]
   }
 }
