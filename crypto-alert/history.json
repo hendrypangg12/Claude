@@ -8818,12 +8818,12 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-23T17:46:31+00:00",
-    "shortlist_count": 22,
+    "time": "2026-12-23T17:48:37+00:00",
+    "shortlist_count": 24,
     "confirmed_count": 0,
     "symbols": [
-      "BSBUSDT",
       "RIVERUSDT",
+      "BSBUSDT",
       "ZECUSDT",
       "STRKUSDT",
       "WLDUSDT",
@@ -8833,8 +8833,8 @@
       "KASUSDT",
       "GALAUSDT",
       "LITUSDT",
-      "TRUMPUSDT",
       "NEARUSDT",
+      "TRUMPUSDT",
       "ATOMUSDT",
       "TIAUSDT",
       "ONDOUSDT",
@@ -8843,7 +8843,9 @@
       "HYPEUSDT",
       "FILUSDT",
       "UNIUSDT",
-      "BTCUSDT"
+      "BTCUSDT",
+      "SUIUSDT",
+      "PYTHUSDT"
     ]
   }
 }
