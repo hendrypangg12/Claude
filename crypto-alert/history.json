@@ -8867,8 +8867,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-24T22:12:44+00:00",
-    "shortlist_count": 6,
+    "time": "2026-12-24T22:14:29+00:00",
+    "shortlist_count": 8,
     "confirmed_count": 0,
     "symbols": [
       "GALAUSDT",
@@ -8876,7 +8876,9 @@
       "PUMPUSDT",
       "LITUSDT",
       "ZECUSDT",
-      "RIVERUSDT"
+      "RIVERUSDT",
+      "HBARUSDT",
+      "AEROUSDT"
     ]
   }
 }
