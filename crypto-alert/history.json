@@ -8818,16 +8818,16 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-24T08:52:34+00:00",
-    "shortlist_count": 16,
+    "time": "2026-12-24T08:54:29+00:00",
+    "shortlist_count": 14,
     "confirmed_count": 0,
     "symbols": [
       "PUMPUSDT",
       "ENAUSDT",
       "LITUSDT",
       "WLDUSDT",
-      "XPLUSDT",
       "ARBUSDT",
+      "XPLUSDT",
       "UNIUSDT",
       "RIVERUSDT",
       "INJUSDT",
@@ -8835,9 +8835,7 @@
       "AEROUSDT",
       "NEARUSDT",
       "AVAXUSDT",
-      "TAOUSDT",
-      "DOTUSDT",
-      "TIAUSDT"
+      "DOTUSDT"
     ]
   }
 }
