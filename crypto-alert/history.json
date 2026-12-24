@@ -8818,8 +8818,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-24T14:14:48+00:00",
-    "shortlist_count": 24,
+    "time": "2026-12-24T14:16:37+00:00",
+    "shortlist_count": 27,
     "confirmed_count": 0,
     "symbols": [
       "PUMPUSDT",
@@ -8834,18 +8834,21 @@
       "XPLUSDT",
       "ARBUSDT",
       "UNIUSDT",
-      "AEROUSDT",
-      "TIAUSDT",
-      "XRPUSDT",
       "ZECUSDT",
-      "ETHFIUSDT",
+      "TIAUSDT",
+      "AEROUSDT",
       "HYPEUSDT",
-      "GALAUSDT",
+      "XRPUSDT",
       "CRVUSDT",
+      "ETHFIUSDT",
       "TAOUSDT",
+      "GALAUSDT",
       "XLMUSDT",
+      "ADAUSDT",
       "DOTUSDT",
-      "ETHUSDT"
+      "ETHUSDT",
+      "PYTHUSDT",
+      "SUIUSDT"
     ]
   }
 }
