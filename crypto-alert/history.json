@@ -8818,8 +8818,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-24T13:10:51+00:00",
-    "shortlist_count": 15,
+    "time": "2026-12-24T13:12:49+00:00",
+    "shortlist_count": 16,
     "confirmed_count": 0,
     "symbols": [
       "PUMPUSDT",
@@ -8829,14 +8829,15 @@
       "WLDUSDT",
       "UNIUSDT",
       "INJUSDT",
-      "ARBUSDT",
       "AEROUSDT",
+      "ARBUSDT",
       "HBARUSDT",
       "TIAUSDT",
-      "AVAXUSDT",
       "ETHFIUSDT",
+      "AVAXUSDT",
+      "HYPEUSDT",
       "XPLUSDT",
-      "HYPEUSDT"
+      "NEARUSDT"
     ]
   }
 }
