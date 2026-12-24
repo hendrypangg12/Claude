@@ -8867,24 +8867,23 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-24T18:16:34+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-24T18:18:35+00:00",
+    "shortlist_count": 13,
     "confirmed_count": 0,
     "symbols": [
-      "STRKUSDT",
       "BTWUSDT",
+      "STRKUSDT",
       "GALAUSDT",
       "PUMPUSDT",
       "ZECUSDT",
       "HBARUSDT",
-      "XRPUSDT",
-      "AEROUSDT",
       "INJUSDT",
+      "AEROUSDT",
+      "XRPUSDT",
       "LITUSDT",
       "XPLUSDT",
       "BTCUSDT",
-      "XLMUSDT",
-      "AVAXUSDT"
+      "XLMUSDT"
     ]
   }
 }
