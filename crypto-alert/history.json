@@ -8818,26 +8818,28 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-24T11:50:35+00:00",
-    "shortlist_count": 16,
+    "time": "2026-12-24T11:52:33+00:00",
+    "shortlist_count": 18,
     "confirmed_count": 0,
     "symbols": [
       "PUMPUSDT",
+      "STRKUSDT",
       "LITUSDT",
       "ENAUSDT",
-      "STRKUSDT",
       "WLDUSDT",
       "INJUSDT",
+      "ARBUSDT",
       "ETHFIUSDT",
       "UNIUSDT",
-      "ARBUSDT",
       "ZECUSDT",
+      "TIAUSDT",
       "XPLUSDT",
       "AEROUSDT",
       "AVAXUSDT",
-      "TIAUSDT",
+      "NEARUSDT",
       "QUSDT",
-      "NEARUSDT"
+      "PYTHUSDT",
+      "TAOUSDT"
     ]
   }
 }
