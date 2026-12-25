@@ -8867,18 +8867,19 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-25T08:38:41+00:00",
-    "shortlist_count": 8,
+    "time": "2026-12-25T08:40:41+00:00",
+    "shortlist_count": 9,
     "confirmed_count": 0,
     "symbols": [
-      "STRKUSDT",
       "ZECUSDT",
+      "STRKUSDT",
       "GALAUSDT",
       "PUMPUSDT",
       "RIVERUSDT",
       "AEROUSDT",
-      "LITUSDT",
-      "RUNEUSDT"
+      "BTWUSDT",
+      "RUNEUSDT",
+      "LITUSDT"
     ]
   }
 }
