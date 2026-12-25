@@ -8891,17 +8891,18 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-25T21:36:27+00:00",
-    "shortlist_count": 7,
+    "time": "2026-12-25T21:38:32+00:00",
+    "shortlist_count": 8,
     "confirmed_count": 0,
     "symbols": [
-      "SKYAIUSDT",
       "LITUSDT",
+      "SKYAIUSDT",
       "ZECUSDT",
       "EVAAUSDT",
       "AEROUSDT",
       "PUMPUSDT",
-      "PENDLEUSDT"
+      "PENDLEUSDT",
+      "TIAUSDT"
     ]
   }
 }
