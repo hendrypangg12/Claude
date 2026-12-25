@@ -28,7 +28,7 @@
     "CYSUSDT": "2026-08-15T14:22:28+00:00",
     "GRVTUSDT": "2026-08-05T08:36:25+00:00",
     "BICOUSDT": "2026-08-26T11:58:30+00:00",
-    "SKYAIUSDT": "2026-12-23T14:08:31+00:00",
+    "SKYAIUSDT": "2026-12-25T14:36:30+00:00",
     "CAPUSDT": "2026-10-25T17:18:25+00:00",
     "TAKEUSDT": "2026-08-07T08:50:35+00:00",
     "GWEIUSDT": "2026-08-07T23:14:32+00:00",
@@ -8864,19 +8864,43 @@
       "time": "2026-12-24T17:40:38+00:00",
       "outcome": "tp1_hit",
       "outcome_time": "2026-12-24T17:54:46+00:00"
+    },
+    {
+      "symbol": "SKYAIUSDT",
+      "pct": 12.12,
+      "price": 0.0914,
+      "quote_volume": 517343.79649,
+      "risk": "🟡 MEDIUM RISK",
+      "confidence": "MEDIUM-HIGH (historis ~62% win rate dari backtest, n=13)",
+      "vol_ratio": 0.5071039710378505,
+      "retrace_pct": 2.9517944361860318,
+      "wick_ratio": 0.7484276729559722,
+      "rsi": 70.47891219966192,
+      "divergence": false,
+      "vol_spike": 0.00898099810505344,
+      "btc_pct": -0.7347337669168564,
+      "sl": 0.0951218,
+      "tp1": 0.09029124,
+      "tp2": 0.08788876000000001,
+      "tp3": 0.084,
+      "funding_rate": 0.006,
+      "orderbook_ratio": 1.0423259056540104,
+      "time": "2026-12-25T14:36:30+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-25T14:34:41+00:00",
-    "shortlist_count": 6,
-    "confirmed_count": 0,
+    "time": "2026-12-25T14:36:30+00:00",
+    "shortlist_count": 7,
+    "confirmed_count": 1,
     "symbols": [
       "EVAAUSDT",
       "RIVERUSDT",
       "ZECUSDT",
       "KASUSDT",
       "AEROUSDT",
-      "GALAUSDT"
+      "GALAUSDT",
+      "SKYAIUSDT"
     ]
   }
 }
