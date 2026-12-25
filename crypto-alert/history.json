@@ -8867,8 +8867,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-25T04:12:41+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-25T04:14:33+00:00",
+    "shortlist_count": 15,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
@@ -8880,11 +8880,12 @@
       "AEROUSDT",
       "ENAUSDT",
       "HBARUSDT",
-      "ETHFIUSDT",
       "XLMUSDT",
+      "ETHFIUSDT",
       "XPLUSDT",
       "BTCUSDT",
-      "XRPUSDT"
+      "SOLUSDT",
+      "RIVERUSDT"
     ]
   }
 }
