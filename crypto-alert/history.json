@@ -8886,20 +8886,20 @@
       "funding_rate": 0.006,
       "orderbook_ratio": 1.0423259056540104,
       "time": "2026-12-25T14:36:30+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-25T14:42:35+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-25T14:40:40+00:00",
-    "shortlist_count": 6,
+    "time": "2026-12-25T14:42:35+00:00",
+    "shortlist_count": 5,
     "confirmed_count": 0,
     "symbols": [
       "EVAAUSDT",
       "RIVERUSDT",
-      "ZECUSDT",
       "KASUSDT",
-      "AEROUSDT",
-      "GALAUSDT"
+      "ZECUSDT",
+      "AEROUSDT"
     ]
   }
 }
