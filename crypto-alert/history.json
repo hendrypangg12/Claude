@@ -8891,14 +8891,15 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-25T23:04:27+00:00",
-    "shortlist_count": 4,
+    "time": "2026-12-25T23:06:46+00:00",
+    "shortlist_count": 5,
     "confirmed_count": 0,
     "symbols": [
       "SKYAIUSDT",
-      "EVAAUSDT",
+      "USELESSUSDT",
       "LITUSDT",
-      "AEROUSDT"
+      "EVAAUSDT",
+      "PENDLEUSDT"
     ]
   }
 }
