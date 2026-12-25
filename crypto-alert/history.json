@@ -8891,7 +8891,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-25T21:38:32+00:00",
+    "time": "2026-12-25T21:40:39+00:00",
     "shortlist_count": 8,
     "confirmed_count": 0,
     "symbols": [
@@ -8900,9 +8900,9 @@
       "ZECUSDT",
       "EVAAUSDT",
       "AEROUSDT",
-      "PUMPUSDT",
       "PENDLEUSDT",
-      "TIAUSDT"
+      "TIAUSDT",
+      "PUMPUSDT"
     ]
   }
 }
