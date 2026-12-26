@@ -8891,18 +8891,19 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-26T01:22:45+00:00",
-    "shortlist_count": 8,
+    "time": "2026-12-26T01:24:41+00:00",
+    "shortlist_count": 9,
     "confirmed_count": 0,
     "symbols": [
       "PLAYUSDT",
       "SKYAIUSDT",
       "USELESSUSDT",
-      "EVAAUSDT",
       "TAOUSDT",
+      "EVAAUSDT",
       "LITUSDT",
-      "PENDLEUSDT",
-      "CRVUSDT"
+      "CRVUSDT",
+      "TIAUSDT",
+      "PENDLEUSDT"
     ]
   }
 }
