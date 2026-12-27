@@ -8915,14 +8915,16 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-27T11:44:29+00:00",
-    "shortlist_count": 4,
+    "time": "2026-12-27T11:46:34+00:00",
+    "shortlist_count": 6,
     "confirmed_count": 0,
     "symbols": [
       "MAGMAUSDT",
-      "TAOUSDT",
       "STRKUSDT",
-      "UNIUSDT"
+      "TAOUSDT",
+      "SKYAIUSDT",
+      "UNIUSDT",
+      "CTUSDT"
     ]
   }
 }
