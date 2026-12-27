@@ -78,7 +78,7 @@
     "ONEUSDT": "2026-11-07T04:22:28+00:00",
     "GUSDT": "2026-11-01T08:16:26+00:00",
     "MYXUSDT": "2026-09-18T17:28:29+00:00",
-    "MAGMAUSDT": "2026-09-18T21:16:28+00:00",
+    "MAGMAUSDT": "2026-12-27T10:14:31+00:00",
     "STGUSDT": "2026-09-19T09:02:24+00:00",
     "ZAMAUSDT": "2026-09-20T12:40:35+00:00",
     "SAGAUSDT": "2026-09-21T16:32:29+00:00",
@@ -8888,19 +8888,42 @@
       "time": "2026-12-25T14:36:30+00:00",
       "outcome": "tp1_hit",
       "outcome_time": "2026-12-25T14:42:35+00:00"
+    },
+    {
+      "symbol": "MAGMAUSDT",
+      "pct": 14.88,
+      "price": 0.4288,
+      "quote_volume": 207778.13283,
+      "risk": "🔴 HIGH RISK (likuiditas tipis / pump ekstrem — rawan slippage & manipulasi)",
+      "confidence": "MEDIUM-HIGH (historis ~62% win rate dari backtest, n=13)",
+      "vol_ratio": 0.44862194802687205,
+      "retrace_pct": 3.4929780338494734,
+      "wick_ratio": 0.5083440308087291,
+      "rsi": 66.15047481472553,
+      "divergence": false,
+      "vol_spike": 0.49605485379752307,
+      "btc_pct": -0.168419327162385,
+      "sl": 0.4487632,
+      "tp1": 0.4223359,
+      "tp2": 0.4087541,
+      "tp3": 0.38677,
+      "funding_rate": 0.082,
+      "orderbook_ratio": 2.6917809691705723,
+      "time": "2026-12-27T10:14:31+00:00",
+      "outcome": null
     }
   ],
   "last_scan": {
-    "time": "2026-12-27T10:12:34+00:00",
+    "time": "2026-12-27T10:14:31+00:00",
     "shortlist_count": 7,
-    "confirmed_count": 0,
+    "confirmed_count": 1,
     "symbols": [
       "MAGMAUSDT",
       "SKYAIUSDT",
       "TAOUSDT",
-      "STRKUSDT",
-      "UNIUSDT",
       "RUNEUSDT",
+      "UNIUSDT",
+      "STRKUSDT",
       "CTUSDT"
     ]
   }
