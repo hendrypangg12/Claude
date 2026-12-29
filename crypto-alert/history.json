@@ -8915,7 +8915,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-29T17:24:35+00:00",
+    "time": "2026-12-29T17:27:08+00:00",
     "shortlist_count": 14,
     "confirmed_count": 0,
     "symbols": [
@@ -8923,16 +8923,16 @@
       "CLOUSDT",
       "FIGHTUSDT",
       "RIVERUSDT",
-      "HOMEUSDT",
-      "PUMPUSDT",
-      "ZECUSDT",
       "STRKUSDT",
+      "PUMPUSDT",
+      "HOMEUSDT",
+      "ZECUSDT",
       "VVVUSDT",
       "NEARUSDT",
       "TRUMPUSDT",
       "FILUSDT",
-      "PENDLEUSDT",
-      "TIAUSDT"
+      "TIAUSDT",
+      "PENDLEUSDT"
     ]
   }
 }
