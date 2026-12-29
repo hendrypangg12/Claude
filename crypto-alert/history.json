@@ -8915,8 +8915,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-29T16:18:31+00:00",
-    "shortlist_count": 13,
+    "time": "2026-12-29T16:20:37+00:00",
+    "shortlist_count": 16,
     "confirmed_count": 0,
     "symbols": [
       "MAGMAUSDT",
@@ -8924,14 +8924,17 @@
       "FIGHTUSDT",
       "HOMEUSDT",
       "STRKUSDT",
-      "ZECUSDT",
       "RIVERUSDT",
+      "ZECUSDT",
       "PUMPUSDT",
       "VVVUSDT",
-      "FILUSDT",
       "NEARUSDT",
+      "FILUSDT",
       "TRUMPUSDT",
-      "WUSDT"
+      "WUSDT",
+      "PENDLEUSDT",
+      "RUNEUSDT",
+      "TIAUSDT"
     ]
   }
 }
