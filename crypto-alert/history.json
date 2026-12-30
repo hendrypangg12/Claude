@@ -8963,8 +8963,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-30T14:44:30+00:00",
-    "shortlist_count": 17,
+    "time": "2026-12-30T14:46:33+00:00",
+    "shortlist_count": 18,
     "confirmed_count": 0,
     "symbols": [
       "MAGMAUSDT",
@@ -8973,17 +8973,18 @@
       "ZECUSDT",
       "NEARUSDT",
       "XPLUSDT",
+      "DOSUSDT",
       "ALGOUSDT",
       "CETUSUSDT",
-      "DOSUSDT",
-      "WIFUSDT",
       "RIVERUSDT",
-      "AEROUSDT",
+      "WIFUSDT",
       "ZROUSDT",
+      "AEROUSDT",
       "WLDUSDT",
       "PYTHUSDT",
       "CRVUSDT",
-      "TIAUSDT"
+      "TIAUSDT",
+      "RUNEUSDT"
     ]
   }
 }
