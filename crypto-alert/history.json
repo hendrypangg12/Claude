@@ -8963,8 +8963,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-30T15:10:52+00:00",
-    "shortlist_count": 22,
+    "time": "2026-12-30T15:12:35+00:00",
+    "shortlist_count": 20,
     "confirmed_count": 0,
     "symbols": [
       "MAGMAUSDT",
@@ -8972,23 +8972,21 @@
       "STRKUSDT",
       "ZECUSDT",
       "RIVERUSDT",
-      "NEARUSDT",
       "CETUSUSDT",
+      "NEARUSDT",
       "ALGOUSDT",
       "DOSUSDT",
       "XPLUSDT",
-      "WIFUSDT",
       "ZROUSDT",
+      "WIFUSDT",
+      "PYTHUSDT",
       "WLDUSDT",
       "AEROUSDT",
-      "PYTHUSDT",
       "CRVUSDT",
-      "TIAUSDT",
-      "UNIUSDT",
       "RUNEUSDT",
       "HOMEUSDT",
-      "PENDLEUSDT",
-      "DOTUSDT"
+      "TIAUSDT",
+      "UNIUSDT"
     ]
   }
 }
