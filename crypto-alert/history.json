@@ -8963,16 +8963,16 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-30T22:08:36+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-30T22:10:36+00:00",
+    "shortlist_count": 15,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
       "NEARUSDT",
       "ZECUSDT",
       "LITUSDT",
-      "MAGMAUSDT",
       "ENAUSDT",
+      "MAGMAUSDT",
       "DOSUSDT",
       "BANANAUSDT",
       "UNIUSDT",
@@ -8980,7 +8980,8 @@
       "XPLUSDT",
       "PYTHUSDT",
       "WLDUSDT",
-      "AEROUSDT"
+      "AEROUSDT",
+      "ETHFIUSDT"
     ]
   }
 }
