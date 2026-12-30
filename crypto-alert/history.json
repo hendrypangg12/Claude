@@ -8934,11 +8934,12 @@
       "funding_rate": 0.099,
       "orderbook_ratio": 0.633912051454748,
       "time": "2026-12-30T04:11:09+00:00",
-      "outcome": null
+      "outcome": "tp1_hit",
+      "outcome_time": "2026-12-30T04:18:53+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-30T04:16:29+00:00",
+    "time": "2026-12-30T04:18:53+00:00",
     "shortlist_count": 8,
     "confirmed_count": 0,
     "symbols": [
