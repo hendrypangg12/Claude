@@ -8958,12 +8958,13 @@
       "funding_rate": 0.181,
       "orderbook_ratio": 1.019566974350249,
       "time": "2026-12-30T13:36:44+00:00",
-      "outcome": null
+      "outcome": "sl_hit",
+      "outcome_time": "2026-12-30T13:58:30+00:00"
     }
   ],
   "last_scan": {
-    "time": "2026-12-30T13:56:28+00:00",
-    "shortlist_count": 17,
+    "time": "2026-12-30T13:58:30+00:00",
+    "shortlist_count": 18,
     "confirmed_count": 0,
     "symbols": [
       "MAGMAUSDT",
@@ -8979,10 +8980,11 @@
       "DOSUSDT",
       "ZROUSDT",
       "WLDUSDT",
-      "CRVUSDT",
       "DOTUSDT",
       "TIAUSDT",
-      "AEROUSDT"
+      "CRVUSDT",
+      "AEROUSDT",
+      "PYTHUSDT"
     ]
   }
 }
