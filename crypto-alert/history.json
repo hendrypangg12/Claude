@@ -8963,7 +8963,7 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-31T02:30:43+00:00",
+    "time": "2026-12-31T02:32:33+00:00",
     "shortlist_count": 30,
     "confirmed_count": 0,
     "symbols": [
@@ -8978,11 +8978,12 @@
       "DOSUSDT",
       "XPLUSDT",
       "AEROUSDT",
-      "BANANAUSDT",
-      "GALAUSDT",
       "WLDUSDT",
-      "ALGOUSDT",
+      "GALAUSDT",
       "PUMPUSDT",
+      "ALGOUSDT",
+      "BANANAUSDT",
+      "MAGMAUSDT",
       "ETHFIUSDT",
       "PENDLEUSDT",
       "FILUSDT",
@@ -8994,9 +8995,8 @@
       "BCHUSDT",
       "ADAUSDT",
       "BTCUSDT",
-      "MAGMAUSDT",
       "HYPEUSDT",
-      "WIFUSDT"
+      "RUNEUSDT"
     ]
   }
 }
