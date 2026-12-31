@@ -8963,8 +8963,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-31T06:16:39+00:00",
-    "shortlist_count": 22,
+    "time": "2026-12-31T06:18:31+00:00",
+    "shortlist_count": 24,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
@@ -8981,14 +8981,16 @@
       "HYPEUSDT",
       "ATOMUSDT",
       "BCHUSDT",
-      "BTCUSDT",
       "ENAUSDT",
+      "BTCUSDT",
       "PENDLEUSDT",
       "ETHUSDT",
-      "PUMPUSDT",
       "LTCUSDT",
+      "PUMPUSDT",
       "LINKUSDT",
-      "DOSUSDT"
+      "ETHFIUSDT",
+      "CRVUSDT",
+      "ADAUSDT"
     ]
   }
 }
