@@ -8963,24 +8963,25 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-31T09:04:26+00:00",
-    "shortlist_count": 14,
+    "time": "2026-12-31T09:06:31+00:00",
+    "shortlist_count": 15,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
       "LITUSDT",
       "ZROUSDT",
+      "MAGMAUSDT",
       "NEARUSDT",
       "ATOMUSDT",
       "ZECUSDT",
       "PYTHUSDT",
-      "MAGMAUSDT",
       "AEROUSDT",
       "HYPEUSDT",
-      "XPLUSDT",
       "UNIUSDT",
+      "XPLUSDT",
       "BTCUSDT",
-      "BCHUSDT"
+      "BCHUSDT",
+      "LTCUSDT"
     ]
   }
 }
