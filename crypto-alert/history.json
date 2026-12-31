@@ -8963,8 +8963,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-31T06:12:38+00:00",
-    "shortlist_count": 22,
+    "time": "2026-12-31T06:14:30+00:00",
+    "shortlist_count": 24,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
@@ -8976,19 +8976,21 @@
       "AEROUSDT",
       "PYTHUSDT",
       "XPLUSDT",
-      "UNIUSDT",
       "GALAUSDT",
+      "UNIUSDT",
       "HYPEUSDT",
-      "BCHUSDT",
-      "ENAUSDT",
       "ATOMUSDT",
-      "BTCUSDT",
+      "ENAUSDT",
+      "BCHUSDT",
       "PUMPUSDT",
+      "BTCUSDT",
       "PENDLEUSDT",
       "ETHUSDT",
       "LTCUSDT",
       "LINKUSDT",
-      "ETHFIUSDT"
+      "DOSUSDT",
+      "ETHFIUSDT",
+      "CRVUSDT"
     ]
   }
 }
