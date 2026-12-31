@@ -8963,35 +8963,34 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-31T05:24:26+00:00",
-    "shortlist_count": 25,
+    "time": "2026-12-31T05:26:27+00:00",
+    "shortlist_count": 24,
     "confirmed_count": 0,
     "symbols": [
-      "MAGMAUSDT",
       "STRKUSDT",
+      "MAGMAUSDT",
       "LITUSDT",
       "NEARUSDT",
-      "ZECUSDT",
       "ZROUSDT",
+      "ZECUSDT",
       "PYTHUSDT",
       "AEROUSDT",
       "XPLUSDT",
-      "PUMPUSDT",
       "UNIUSDT",
       "GALAUSDT",
+      "PUMPUSDT",
       "ENAUSDT",
       "WLDUSDT",
       "HYPEUSDT",
-      "ETHFIUSDT",
       "ALGOUSDT",
-      "BTCUSDT",
-      "PENDLEUSDT",
-      "DOSUSDT",
+      "ETHFIUSDT",
       "ATOMUSDT",
+      "BTCUSDT",
+      "DOSUSDT",
       "BCHUSDT",
-      "ETHUSDT",
       "FILUSDT",
-      "LINKUSDT"
+      "PENDLEUSDT",
+      "ETHUSDT"
     ]
   }
 }
