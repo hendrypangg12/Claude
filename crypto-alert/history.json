@@ -8963,8 +8963,8 @@
     }
   ],
   "last_scan": {
-    "time": "2026-12-31T07:54:29+00:00",
-    "shortlist_count": 22,
+    "time": "2026-12-31T07:56:33+00:00",
+    "shortlist_count": 23,
     "confirmed_count": 0,
     "symbols": [
       "STRKUSDT",
@@ -8982,13 +8982,14 @@
       "BCHUSDT",
       "GALAUSDT",
       "BTCUSDT",
-      "ENAUSDT",
       "MAGMAUSDT",
-      "PUMPUSDT",
       "LTCUSDT",
+      "ENAUSDT",
+      "PUMPUSDT",
       "ETHUSDT",
+      "PENDLEUSDT",
       "ADAUSDT",
-      "PENDLEUSDT"
+      "WLDUSDT"
     ]
   }
 }
