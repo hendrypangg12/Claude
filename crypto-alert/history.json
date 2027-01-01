@@ -8963,8 +8963,8 @@
     }
   ],
   "last_scan": {
-    "time": "2027-01-01T17:10:35+00:00",
-    "shortlist_count": 17,
+    "time": "2027-01-01T17:12:25+00:00",
+    "shortlist_count": 18,
     "confirmed_count": 0,
     "symbols": [
       "MAGMAUSDT",
@@ -8973,17 +8973,18 @@
       "BTWUSDT",
       "PUMPUSDT",
       "NEARUSDT",
-      "GRVTUSDT",
       "TIAUSDT",
       "LITUSDT",
+      "GRVTUSDT",
       "ENAUSDT",
       "STRKUSDT",
       "HYPEUSDT",
-      "ZROUSDT",
       "WUSDT",
       "ADAUSDT",
       "SUIUSDT",
-      "AVAXUSDT"
+      "ZROUSDT",
+      "AVAXUSDT",
+      "DOTUSDT"
     ]
   }
 }
