@@ -2,6 +2,17 @@
   "brand": "storykantor",
   "posts": [
     {
+      "id": "2027-01-01_10-58-31",
+      "date": "2027-01-01",
+      "time": "10:58",
+      "label": "STORY KANTOR",
+      "title": "Rekan kerja toxic bikin senin makin berat.",
+      "tanggal_berita": "",
+      "sumber": "",
+      "slides": 1,
+      "reel": false
+    },
+    {
       "id": "2027-01-01_03-10-26",
       "date": "2027-01-01",
       "time": "03:10",
@@ -143,17 +154,6 @@
       "sumber": "",
       "slides": 1,
       "reel": false
-    },
-    {
-      "id": "2026-12-28_21-48-54",
-      "date": "2026-12-28",
-      "time": "21:48",
-      "label": "STORY KANTOR",
-      "title": "Interview kerja nanya soal passion, giliran diterima nanya kenapa lambat submit laporan.",
-      "tanggal_berita": "",
-      "sumber": "",
-      "slides": 1,
-      "reel": true
     }
   ]
 }
